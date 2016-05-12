@@ -1,6 +1,7 @@
 ## Tutorial
-* [[Creating your first blueprint application]]
- 
+
+COMING SOON
+
 ## Developer Guide
 
 * [[Models]]
