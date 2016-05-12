@@ -1,4 +1,4 @@
-## Getting Started
+## Tutorial
 * [[Creating your first blueprint application]]
  
 ## Developer Guide
