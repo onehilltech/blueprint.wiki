@@ -5,7 +5,8 @@ COMING SOON
 ## Developer Guide
 
 * [[Models]]
-* [[Controllers]]
 * [[Views]]
+* [[Controllers]]
 * [[Routers]]
 * [[Listeners]]
+* [[Configurations]]
