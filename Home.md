@@ -14,5 +14,5 @@ COMING SOON
 
 ### Messaging
 
-* [[Messaging|Architecture:Listeners]]
 * [[Messaging|Architecture:Messaging]]
+* [[Listeners|Architecture:Listeners]]
