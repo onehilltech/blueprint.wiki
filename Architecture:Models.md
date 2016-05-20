@@ -19,12 +19,11 @@ To define a model, first include `blueprint` in your model file:
 var blueprint = require ('@onehilltech/blueprint');
 ```
 
-Next, define the model's schema. Since Blueprint is designed to use 
-[MongoDB](https://www.mongodb.com), it uses [Mongoose](http://mongoosejs.com) 
+Next, define the model's schema. Since uses [Mongoose](http://mongoosejs.com) 
 as the underlying framework to integrate with [MongoDB](https://www.mongodb.com). 
 The schema definition of a Blueprint model is therefore the same as a 
-[Mongoose schema](http://mongoosejs.com/docs/guide.html). You must, however, 
-use the `Schema` class exported from Blueprint.
+[Mongoose schema](http://mongoosejs.com/docs/guide.html). You must, 
+however, use the `blueprint.Schema` class exported from Blueprint.
 
 ```javascript
 var schema = new blueprint.Schema({
@@ -36,9 +35,9 @@ var schema = new blueprint.Schema({
 });
 ```
 
-After defining the schema for a model, we must inform Blueprint to define
-the model. The define model must then be exported from the module to ensure
-it can be accessed by other modules.
+After defining the model's schema, we must inform Blueprint to define
+the model. The defined model must then be exported from the module to 
+ensure it can be accessed by other modules.
 
 ```javascript
 const COLLECTION_NAME = 'person';
@@ -46,3 +45,16 @@ module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 ```
 
 ### Access the Model Definition
+
+The model definition can be accessed two ways. The first method is to
+import the module into the target model:
+
+    var Person = require ('../models/Person');
+
+The second method is accessing the model via the Blueprint application:
+
+    var blueprint = require ('@onehilltech/blueprint');
+    var Person = blueprint.app.models.Person;
+
+In case of the latter approach, the `models` object has the same nesting 
+structure as the `app/models` directory. 
