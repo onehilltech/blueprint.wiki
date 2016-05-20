@@ -4,6 +4,7 @@ COMING SOON
 
 ## Developer Guide
 
+### Architecture 
 
 * [[Models|Architecture:Models]]
 * [[Views|Architecture:Views]]
