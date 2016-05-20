@@ -60,5 +60,5 @@ var blueprint = require ('@onehilltech/blueprint');
 var Person = blueprint.app.models.Person;
 ```
 
-In case of the latter approach, the `models` object has the same nesting 
+In the latter approach, the `models` object has the same nesting 
 structure as the `app/models` directory. 
