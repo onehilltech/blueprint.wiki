@@ -47,7 +47,7 @@ module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 ### Access the Model Definition
 
 The model definition can be accessed two ways. The first method is to
-import the module into the target model:
+import the model into the target module:
 
 ```javascript
 var Person = require ('../models/Person');
@@ -60,5 +60,5 @@ var blueprint = require ('@onehilltech/blueprint');
 var Person = blueprint.app.models.Person;
 ```
 
-In the latter approach, the `models` object has the same nesting 
+In the latter approach, the `models` object has the same nesting
 structure as the `app/models` directory. 
