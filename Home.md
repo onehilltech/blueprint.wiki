@@ -4,9 +4,11 @@ COMING SOON
 
 ## Developer Guide
 
+
 * [[Models|Architecture:Models]]
-* [[Views]]
-* [[Controllers]]
-* [[Routers]]
-* [[Listeners]]
-* [[Configurations]]
+* [[Views|Architecture:Views]]
+* [[Controllers|Architecture:Controllers]]
+* [[Routers|Architecture:Routers]]
+
+* [[Configurations|Architecture:Configurations]]
+* [[Messaging|Architecture:Messaging]]
