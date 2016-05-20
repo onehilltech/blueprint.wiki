@@ -44,6 +44,24 @@ const COLLECTION_NAME = 'person';
 module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 ```
 
+The final file should look as follows:
+
+```javascript
+// app/model/Person.js
+var blueprint = require ('@onehilltech/blueprint');
+
+var schema = new blueprint.Schema({
+  // First name of the person.
+  first_name: {type: String, required: true, trim: true},
+
+  // Last name of the person.
+  last_name: {type: String, required: true, trim: true},
+});
+
+const COLLECTION_NAME = 'person';
+module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
+```
+
 ### Access the Model Definition
 
 The model definition can be accessed two ways. The first method is to
@@ -62,3 +80,5 @@ var Person = blueprint.app.models.Person;
 
 In the latter approach, the `models` object has the same nesting
 structure as the `app/models` directory. 
+
+Happy Coding!
