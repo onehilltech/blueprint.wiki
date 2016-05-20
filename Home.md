@@ -6,11 +6,11 @@ COMING SOON
 
 ### Application 
 
-* [[Models|Architecture:Models]]
-* [[Views|Architecture:Views]]
-* [[Controllers|Architecture:Controllers]]
-* [[Routers|Architecture:Routers]]
-* [[Configurations|Architecture:Configurations]]
+* [[Models|App:Models]]
+* [[Views|App:Views]]
+* [[Controllers|App:Controllers]]
+* [[Routers|App:Routers]]
+* [[Configurations|App:Configurations]]
 
 ### Messaging
 
