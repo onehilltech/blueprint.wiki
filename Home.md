@@ -9,6 +9,5 @@ COMING SOON
 * [[Views|Architecture:Views]]
 * [[Controllers|Architecture:Controllers]]
 * [[Routers|Architecture:Routers]]
-
 * [[Configurations|Architecture:Configurations]]
 * [[Messaging|Architecture:Messaging]]
