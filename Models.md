@@ -1,13 +1,13 @@
-## Overview
+### Overview
 
 Models are data objects serialized/deserialized to/from the database.
 
-## Location
+### Location
 
 All models are located in `app/models` directory. Models can also be
 placed in subdirectories in `app/models` to improve organization.
 
-## Defining a model
+### Defining a model
 
 Models are defined by their schema. The model's schema defines the different
 fields of the model. Each field can attributes that defines its semantics.
