@@ -15,7 +15,7 @@ fields of the model. Each field can attributes that defines its semantics.
 To define a model, first include `blueprint` in your model file:
 
 ```javascript
-// app/model/Person.js
+// app/models/Person.js
 var blueprint = require ('@onehilltech/blueprint');
 ```
 
@@ -47,7 +47,7 @@ module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 The final file should look as follows:
 
 ```javascript
-// app/model/Person.js
+// app/models/Person.js
 var blueprint = require ('@onehilltech/blueprint');
 
 var schema = new blueprint.Schema({
