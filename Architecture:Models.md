@@ -62,7 +62,7 @@ const COLLECTION_NAME = 'person';
 module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 ```
 
-### Access the Model Definition
+### Access the model definition
 
 The model definition can be accessed two ways. The first method is to
 import the model into the target module:
