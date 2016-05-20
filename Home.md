@@ -4,7 +4,7 @@ COMING SOON
 
 ## Developer Guide
 
-* [[Models]]
+* [[Models|Architecture:Models]]
 * [[Views]]
 * [[Controllers]]
 * [[Routers]]
