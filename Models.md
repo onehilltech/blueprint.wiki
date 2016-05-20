@@ -40,7 +40,7 @@ After defining the schema for a model, we must inform Blueprint to define
 the model. The define model must then be exported from the module to ensure
 it can be accessed by other modules.
 
-```javascript```
+```javascript
 const COLLECTION_NAME = 'person';
 module.exports = exports = blueprint.model (COLLECTION_NAME, schema);
 ```
