@@ -4,7 +4,7 @@ COMING SOON
 
 ## Developer Guide
 
-### Application 
+### Application Framework
 
 * [[Models|Application:Models]]
 * [[Views|Application:Views]]
@@ -12,7 +12,7 @@ COMING SOON
 * [[Routers|Application:Routers]]
 * [[Configurations|Application:Configurations]]
 
-### Messaging
+### Messaging Framework
 
 * [[Messengers|Messaging:Messengers]]
 * [[Listeners|Messaging:Listeners]]
