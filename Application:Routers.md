@@ -42,8 +42,8 @@ module.exports = exports = {
 
   /* array of functions */
   '/v2': [
-      cors (),
-      passport.authenticate ('bearer', {session: false})
+    cors (),
+    passport.authenticate ('bearer', {session: false})
   ],
 
   '/helloworld': {
