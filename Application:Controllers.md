@@ -75,6 +75,8 @@ each concern is separate. [Blueprint.js](https://github.com/onehilltech/blueprin
 also uses [express-validator](https://github.com/ctavan/express-validator), which 
 simplifies the validation and sanitization process.
 
+Here is a binding method to echo the age and name in the input.
+
 ```javascript
 HelloWorldController.prototype.echoInput = function () {
   /**
@@ -114,7 +116,8 @@ HelloWorldController.prototype.echoInput = function () {
      * @required
      */
     execute: function (req, res, callback) {
-      res.status (200).render ('echo', req.body);
+      var data = {name: req.body.name, age: req.body.age};
+      res.status (200).render ('echo', data);
       return callback (null);
     }
   };
