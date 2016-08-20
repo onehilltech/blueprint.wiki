@@ -36,16 +36,17 @@ module.exports = exports = {
 };
 ```
 
-This approach is good if you have a static view that is under a route
-containing a parameter (i.e., a portion of the route is dynamic).
-
 The second approach is the manually render the view from the controller
 as the response as shown in the example below.
 
 ```javascript
 HelloWorldController.prototype.getPage = function () {
   return function (req, res) {
-    res.render ('helloworld');
+    User.findById (req.user, function (err, user) {
+      if (!err) return res.status (500).json ({errors: 'Failed to locate user'});
+      if (!user) return res.sendStatus (404);
+      return res.status (200).render ('helloworld', user.toJSON ());
+    });
   };
 }
 ```
