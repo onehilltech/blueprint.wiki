@@ -14,6 +14,7 @@ methods on the controller class are candidate for binding to routes. The example
 shows the initial definition for the `HelloWorldController` class.
 
 ```javascript
+// app/controllers/HelloWorldController.js
 var blueprint = require ('@onehilltech/blueprint')
   ;
 
