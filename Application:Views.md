@@ -1,7 +1,7 @@
 ### Overview
 
-Views are templates dynamically generated on the server, and then sent to the client.
-
+Views are text-based responses dynamically generated (or rendered) on the server from a template, and then sent to the client. Views are equivalent to `res.render (file)` in [Express.js](https://expressjs.com).
+ 
 ### Location
 
 All views are located in `app/views` directory.
@@ -16,6 +16,11 @@ This means views can be defined using any template engine support by
 * [ejs](https://github.com/visionmedia/ejs)
 * [mustache](https://github.com/janl/mustache.js)
 * [pug](https://github.com/pugjs/pug)
+
+The extension of the view must be equal to the name of the target view engine.
+For example, `.ejs` corresponds to [ejs](https://github.com/visionmedia/ejs),
+`.mustache` corresponds to [mustache](https://github.com/janl/mustache.js), and
+`.pug` or `.jade` corresponds to [pug](https://github.com/pugjs/pug). 
 
 ### Using the view
 
@@ -37,5 +42,14 @@ as the response as shown in the example below.
 
 The second approach is the current approach in [Express.js](https://expressjs.com),
 and is good when rendering a template based on dynamic data.
+
+### Defining the application view engines
+
+One or more engines must be specified on an [Express.js](https://expressjs.com)
+application using the `app.engine(ext, render)` method. 
+[Blueprint.js](https://github.com/onehilltech/blueprint) addresses this requirements
+by auto-detecting the different kinds of views in the application, including imported 
+[Blueprint.js](https://github.com/onehilltech/blueprint) modules, at load-time. It is
+therefore important that the [extensions of the views match the target view engine](#Defining-a-view).
 
 Happy Coding!
