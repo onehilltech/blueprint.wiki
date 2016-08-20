@@ -79,16 +79,22 @@ simplifies the validation and sanitization process.
 HelloWorldController.prototype.echoInput = function () {
   return {
     validate: function (req, callback) {
+      req.checkBody ('name', 'Missing name parameter').notEmpty ();
+      req.checkBody ('age', 'Missing age').notEmpty ().isInt ({min: 0});
 
+      return callback (req.validationErrors (true));
     },
 
     sanitize: function (req, callback) {
-
+      req.sanitizeBody ('age').toInt ();
+      return callback (null);
     },
 
     execute: function (req, res, callback) {
-
+      res.status (200).render ('echo', req.body);
     }
   };
 }
 ```
+
+The `validate` and `sanitize` properties are optional. The `execute` properties is required.
