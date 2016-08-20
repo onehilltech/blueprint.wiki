@@ -4,7 +4,8 @@ Controllers define the business-logic of the application, and connect routes to 
  
 ### Location
 
-All views are located in `app/controllers` directory.
+All views are located in `app/controllers` directory. Controllers must have the extension
+of `Controller.js`.
 
 ### Defining a controller
 
