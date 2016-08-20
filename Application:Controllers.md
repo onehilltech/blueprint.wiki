@@ -120,3 +120,5 @@ HelloWorldController.prototype.echoInput = function () {
   };
 }
 ```
+
+Happy Coding!
