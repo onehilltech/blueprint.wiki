@@ -88,7 +88,7 @@ HelloWorldController.prototype.echoInput = function () {
   
   return {
     /**
-     * Optional.
+     * @optional
      *
      * If there is a validation error, then status code 400 is returned to
      * the client.
@@ -100,7 +100,7 @@ HelloWorldController.prototype.echoInput = function () {
     },
 
     /**
-     * Optional.
+     * @optional
      *
      * If there is a sanitization error, then status code 400 is returned to
      * the client.
@@ -111,7 +111,7 @@ HelloWorldController.prototype.echoInput = function () {
     },
 
     /**
-     * Required.
+     * @required
      */
     execute: function (req, res, callback) {
       res.status (200).render ('echo', req.body);
