@@ -22,6 +22,8 @@ define a reaction object. The reaction object can either return a view, or
 call a method on a controller.
 
 ```javascript
+// app/routers/HelloWorldRouter.js
+
 module.exports = exports = {
   '/helloworld': {
     /* Allowed HTTP methods, and reactions */
