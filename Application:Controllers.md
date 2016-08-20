@@ -78,7 +78,7 @@ simplifies the validation and sanitization process.
 ```javascript
 HelloWorldController.prototype.echoInput = function () {
   /**
-   * The callback functions return either null to signify no error,
+   * The callback function returns either null to signify no error,
    * or an object (e.g., an Error object or regular object object) to
    * signify an error. 
    *
