@@ -1,13 +1,13 @@
-### Overview
+## Overview
 
 Controllers define the business-logic of the application, and connect routes to the models.
  
-### Location
+## Location
 
 All controllers are located in `app/controllers` directory. Controllers must have the suffix 
 `Controller.js`.
 
-### Defining a controller
+## Defining a controller
 
 Controllers in [Blueprint.js](https://github.com/onehilltech/blueprint) are JavaScript 
 classes exported from a module that must derive from `blueprint.BaseController`. The 
@@ -37,7 +37,7 @@ blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 module.exports = exports = HelloWorldController;
 ```
 
-### Binding Methods on a Controller
+## Binding Methods on a Controller
 
 Binding methods on a controller are methods designated for binding to 
 routes. Using the source code above, let's assume `getHomePage` is a
@@ -45,7 +45,9 @@ binding method. There are two methods for implementing binding methods
 in [Blueprint.js](https://github.com/onehilltech/blueprint). The elected
 approach is defined by the value returned by the binding method.
 
-**Simple**. The simple binding method is to return either a Express.js
+### Simple Approach
+
+The simple binding method is to return either a Express.js
 [middleware function](https://expressjs.com/en/guide/writing-middleware.html), 
 or an array of Express.js 
 [middleware functions](https://expressjs.com/en/guide/writing-middleware.html). 
@@ -58,7 +60,9 @@ HelloWorldController.prototype.getHomePage = function () {
 }
 ```
 
-**Validate, sanitize, execute**. The preferred method is to return an object
+### Validate, Sanitize, and Execute (VaSE) Approach
+
+The preferred method is to return an object
 that allows you to validate, sanitize, and execute a request. This method
 is specific to the [Blueprint.js](https://github.com/onehilltech/blueprint)
 framework. It originated from the need to:
