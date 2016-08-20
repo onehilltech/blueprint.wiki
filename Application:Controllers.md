@@ -57,7 +57,21 @@ HelloWorldController.prototype.getHomePage = function () {
 }
 ```
 
-**Validate, sanitize, execute**.
+**Validate, sanitize, execute**. The preferred method is to return an object
+that allows you to validate, sanitize, and execute a request. This method
+is specific to the [Blueprint.js](https://github.com/onehilltech/blueprint)
+framework. It originated from the need to:
+
+1. Validate input data (e.g., query, body, and params),
+2. Sanitize the input data by converting it from a string to a type-specific
+   variable, such as an Integer, or ObjectId.
+3. Execute the request if validation and sanitization passes.
+
+Unfortunately, completing the steps above would either lead to nested
+code with multiple return locations, or implementing the same blueprint in 
+each binding method. [Blueprint.js](https://github.com/onehilltech/blueprint) 
+address this problem by allowing binding methods to return an object where 
+each concern is separate.
 
 In this example, `getHomePage` is a binding method.
 
