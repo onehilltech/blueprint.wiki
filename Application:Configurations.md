@@ -28,7 +28,7 @@ You access the configuration though the `app.configs` property. Each configurati
 module is a property on `app.configs`.
 
 It is best practice to access `app.configs` after the application is initialized.
-This is accomplished by [[listening|Messaging%3AListeners]] for the `app.init` event.
+This is accomplished by [[listening|Messaging:Listeners]] for the `app.init` event.
 For example, the code snippet below shows how to access the Facebook API
 key from the configuration above:
 
