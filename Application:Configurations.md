@@ -32,11 +32,16 @@ key from the configuration above:
 ```javascript
 // app/controllers/FacebookController.js
 
+// ...
+
 var apiKey;
 
 blueprint.once ('app.init', function (app) {
   apiKey = app.configs.facebook.api_key;
 });
+
+// ...
+
 ```
 
 
