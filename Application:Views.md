@@ -29,7 +29,11 @@ There are two approaches to use a view. First approach is to specify the
 view within a router. 
 
 ```javascript
-
+module.exports = exports = {
+  '/helloworld': {
+    get: { view: 'helloworld' }
+  }
+};
 ```
 
 This approach is good if you have a static view that is under a route
