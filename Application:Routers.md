@@ -30,9 +30,21 @@ define a reaction object. The reaction object can either return a view, or
 call a method on a controller.
 
 ```javascript
-// app/routers/HelloWorldRouter.js
+// app/routers/ExampleRouter.js
+var cors = require ('cors')
+  , passport = require ('password')
+  ;
 
 module.exports = exports = {
+  /* single function */
+  '/v1': cors (),
+
+  /* array of functions */
+  '/v2': [
+      cors (),
+      passport.authenticate ('bearer', {session: false})
+  ],
+
   '/helloworld': {
     /* Allowed HTTP methods, and reactions */
     get : { view: 'homepage' },
