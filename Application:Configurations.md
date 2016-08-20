@@ -1,9 +1,9 @@
-### Overview
+## Overview
 
 Configurations define property values used by the application to configure
 its behavior.
 
-### Location
+## Location
 
 All configurations are located in `app/configs` directory. The configuration
 file must have the extension `.config.js`. Environment-specific configurations 
@@ -11,7 +11,7 @@ file must have the extension `.config.js`. Environment-specific configurations
 environment (e.g., `app/configs/production`). Environment-specific configurations 
 overwrite the values in general-purpose configuration files.
 
-### Defining a configuration
+## Defining a configuration
 
 Define a configuration by exporting an object from the configuration file:
 
@@ -22,7 +22,7 @@ module.exports = exports = {
 };
 ```
 
-### Accessing a configuration
+## Accessing a configuration
 
 You access the configuration though the `app.configs` property. Each configuration
 module is a property on `app.configs`.
