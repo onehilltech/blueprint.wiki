@@ -71,7 +71,9 @@ Unfortunately, completing the steps above would either lead to nested
 code with multiple return locations, or implementing the same blueprint in 
 each binding method. [Blueprint.js](https://github.com/onehilltech/blueprint) 
 address this problem by allowing binding methods to return an object where 
-each concern is separate.
+each concern is separate. Likewise, [Blueprint.js](https://github.com/onehilltech/blueprint) 
+uses [express-validator](https://github.com/ctavan/express-validator), which 
+simplifies the validation and sanitization process.
 
 ```javascript
 HelloWorldController.prototype.echoInput = function () {
