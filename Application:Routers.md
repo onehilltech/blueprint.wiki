@@ -1,7 +1,7 @@
 ### Overview
 
 Routers define the paths accessible to a client, and direct client requests to
-methods on a [[controller|Application:Controller]]. 
+methods on a [[controller|Application:Controllers]]. 
 
 ### Location
 
