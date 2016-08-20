@@ -43,7 +43,11 @@ The second approach is the manually render the view from the controller
 as the response as shown in the example below.
 
 ```javascript
-
+HelloWorldController.prototype.getPage = function () {
+  return function (req, res) {
+    res.render ('helloworld');
+  };
+}
 ```
 
 The second approach is the current approach in [Express.js](https://expressjs.com),
