@@ -15,6 +15,7 @@ shows the initial definition for the `HelloWorldController` class.
 
 ```javascript
 // app/controllers/HelloWorldController.js
+
 var blueprint = require ('@onehilltech/blueprint')
   ;
 
