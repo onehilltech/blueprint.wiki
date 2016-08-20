@@ -44,10 +44,10 @@ binding method. There are two methods for implementing binding methods
 in [Blueprint.js](https://github.com/onehilltech/blueprint). The elected
 approach is defined by the value returned by the binding method.
 
-**Function**. Binding methods can return values that are
+**Simple**. Binding methods can return values that are
 [Express.js](https://expressjs.com) compatible middleware.
 
-**Blueprint.js compatible**.
+**Validate, sanitize, execute**.
 
 In this example, `getHomePage` is a binding method.
 
