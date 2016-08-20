@@ -42,6 +42,11 @@ then use the fully qualified name of the controller based on its subdirectory
 nesting. For example, `echoInput` in `app/controllers/a/b/c/HelloWorldController` 
 is referenced as `a.b.c.HelloWorldController@echoInput` in the router definition.
 
-**Parameters.**
+**Parameters.** Parameters are keys in the object definition that begin with `:`. 
+The value of a parameter is an object. The object either defines the property on
+the `req` object to set, or a method on the controller to invoke. In the latter
+case, the controller method must return a function suitable for [Express.js router.param]
+(https://expressjs.com/en/4x/api.html#router.param).
+
 
 Happy Coding!
