@@ -31,6 +31,7 @@ call a method on a controller.
 
 ```javascript
 // app/routers/ExampleRouter.js
+
 var cors = require ('cors')
   , passport = require ('password')
   ;
