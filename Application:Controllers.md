@@ -110,6 +110,9 @@ HelloWorldController.prototype.echoInput = function () {
       return callback (null);
     },
 
+    /**
+     * Required.
+     */
     execute: function (req, res, callback) {
       res.status (200).render ('echo', req.body);
       return callback (null);
