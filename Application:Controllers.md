@@ -10,8 +10,9 @@ All views are located in `app/controllers` directory.
 
 Controllers in [Blueprint.js](https://github.com/onehilltech/blueprint) are JavaScript 
 classes exported from a module that must derive from `blueprint.BaseController`. The 
-methods on the controller class are candidate for binding to routes. The example below 
-shows the initial definition for the `HelloWorldController` class.
+methods on the controller class are candidate for binding to routes. These are called
+`binding methods`. The example below shows the initial definition for the `HelloWorldController` 
+class.
 
 ```javascript
 // app/controllers/HelloWorldController.js
@@ -34,3 +35,7 @@ blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 
 module.exports = exports = HelloWorldController;
 ```
+
+In this example, `getHomePage` is a binding method.
+
+### Binding Methods on a Controller
