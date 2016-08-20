@@ -63,21 +63,24 @@ then use the fully qualified name of the controller based on its subdirectory
 nesting. For example, `echoInput` in `app/controllers/a/b/c/HelloWorldController` 
 is referenced as `a.b.c.HelloWorldController@echoInput` in the router definition.
 
-### Parameters
+### Explicit Handling of Parameters
 
-Parameters are keys in the object definition that begin with `:`. 
-The value of a parameter is an object. The object either defines the property on
-the `req` object to set, or a method on the controller to invoke. In the latter
-case, the controller method must return a function suitable for [Express.js router.param]
-(https://expressjs.com/en/4x/api.html#router.param).
+Parameters are dynamic portions of a route that begin with `:`. If a parameter
+is part of a path in the router blueprint file, then it will be present on the
+`req.params` object. You optionally also specify a reaction to a parameter, similar
+to [path](#path) definitions discussed above.
 
+If you explicitly define a reaction for a parameter, the method on the 
+controller must return a `function(req, res, next, id)` as expected by 
+[Express.js](http://expressjs.com/en/api.html#router.param).
+ 
 The following example shows how to define and use the `messageId` parameter.
 
 ```javascript
 // app/routers/MessageRouter.js
 
 module.exports = exports = {
-  ':messageId': { property: 'messageId' },
+  ':messageId': { action: 'MessageController@printParam' },
 
   '/messages': {
     /* Allowed HTTP methods, and reactions */
@@ -90,6 +93,17 @@ module.exports = exports = {
     }
   }
 };
+```
+
+Here is the `printParam` method on `MessageController`:
+
+```javascript
+MessageController.prototype.printParam = function () {
+  return function (req, res, next, id) {
+    console.log (id);
+    return next ();
+  }
+}
 ```
 
 Happy Coding!
