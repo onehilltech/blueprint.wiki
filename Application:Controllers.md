@@ -8,3 +8,24 @@ All views are located in `app/controllers` directory.
 
 ### Defining a controller
 
+Controllers in [Blueprint.js](https://github.com/onehilltech/blueprint) are JavaScript 
+classes exported from a module that must derive from `blueprint.BaseController`. The 
+methods on the controller class are candidate for binding to routes. The example below 
+shows the initial definition for the `HelloWorldController` class.
+
+```javascript
+var blueprint = require ('@onehilltech/blueprint')
+  ;
+
+HelloWorldController () {
+  blueprint.BaseController.call (this);
+}
+
+HelloWorldController.prototype.getHomePage = function () {
+  // return handler definition
+}
+
+blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
+
+module.exports = exports = HelloWorldController;
+```
