@@ -74,7 +74,8 @@ If you explicitly define a reaction for a parameter, the method on the
 controller must return a `function(req, res, next, id)` as expected by 
 [Express.js](http://expressjs.com/en/api.html#router.param).
  
-The following example shows how to define and use the `messageId` parameter.
+The following example shows how to explicitly handle the `messageId` 
+parameter.
 
 ```javascript
 // app/routers/MessageRouter.js
