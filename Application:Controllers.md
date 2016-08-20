@@ -124,4 +124,8 @@ HelloWorldController.prototype.echoInput = function () {
 }
 ```
 
+As shown in the code snippet above, we first validate the name and
+age input values. Next, we sanitize the age. Last, we render the 
+`echo` view using the name and age provided as input values.
+
 Happy Coding!
