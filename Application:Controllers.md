@@ -96,6 +96,17 @@ HelloWorldController.prototype.echoInput = function () {
       return callback (req.validationErrors (true));
     },
 
+    /**
+     * The callback function returns either null to signify no error,
+     * or an object (e.g., an Error object or regular object object) to
+     * signify an error. 
+     *
+     * If there is a sanitization error, then status code 400 is returned to
+     * the client.
+     *
+     * Can use blueprint.errors.HttpError to control status code and 
+     * error message.
+     */
     sanitize: function (req, callback) {
       req.sanitizeBody ('age').toInt ();
       return callback (null);
