@@ -45,7 +45,9 @@ in [Blueprint.js](https://github.com/onehilltech/blueprint). The elected
 approach is defined by the value returned by the binding method.
 
 **Simple**. The simple binding method is to return either a Express.js
-middleware function, or an array of Express.js middleware functions. 
+[middleware function](https://expressjs.com/en/guide/writing-middleware.html), 
+or an array of Express.js 
+[middleware functions](https://expressjs.com/en/guide/writing-middleware.html). 
 
 ```javascript
 
