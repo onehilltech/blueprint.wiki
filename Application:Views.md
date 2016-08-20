@@ -32,7 +32,8 @@ view within a router.
 
 ```
 
-This approach is good if you have a static view.
+This approach is good if you have a static view that is under a route
+containing a parameter (i.e., part of the route is dynamic).
 
 The second approach is the manually render the view from the controller
 as the response as shown in the example below.
