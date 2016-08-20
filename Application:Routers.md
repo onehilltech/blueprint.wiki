@@ -52,5 +52,25 @@ the `req` object to set, or a method on the controller to invoke. In the latter
 case, the controller method must return a function suitable for [Express.js router.param]
 (https://expressjs.com/en/4x/api.html#router.param).
 
+The following example shows how to define and use the `messageId` parameter.
+
+```javascript
+// app/routers/MessageRouter.js
+
+module.exports = exports = {
+  ':messageId': { property: 'messageId' },
+
+  '/messages': {
+    /* Allowed HTTP methods, and reactions */
+    get : { action: 'MessageController@getMessages' },
+    post: { action: 'MessageController@createMessage' },  
+    
+    '/:messageId': {
+      get   : { action: 'MessageController@getMessage' }
+      delete: { action: 'MessageController@deleteMessage' }
+    }
+  }
+};
+```
 
 Happy Coding!
