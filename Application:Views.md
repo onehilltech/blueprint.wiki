@@ -1,6 +1,6 @@
 ### Overview
 
-Views are text-based responses dynamically generated (or rendered) on the server from a template, and then sent to the client. Views are equivalent to `res.render (file)` in [Express.js](https://expressjs.com).
+Views are text-based responses dynamically generated (or rendered) on the server from a template, and then sent to the client. Views are equivalent to `res.render(file)` in [Express.js](https://expressjs.com).
  
 ### Location
 
