@@ -7,7 +7,7 @@ methods on a [[controller|Application:Controllers]].
 
 All routers are located in `app/routers` directory. Router files must have the 
 suffix `Router.js`. Routers can be located in subdirectories, which becomes the
-base path for routes defined in the router. For example, `app/routers/v1/CommentsRouter.js` 
+base path for its routes. For example, `app/routers/v1/CommentsRouter.js` 
 will have a base path of `/v1`.
 
 ### Defining a router
