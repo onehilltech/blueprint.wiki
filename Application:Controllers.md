@@ -27,7 +27,8 @@ HelloWorldController.prototype.getHomePage = function () {
   // return handler definition
 }
 
-// The second parameter is optional if base class is blueprint.BaseController.
+// Helper method for defining a controller. The second parameter is
+// optional if base class is blueprint.BaseController.
 blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 
 module.exports = exports = HelloWorldController;
