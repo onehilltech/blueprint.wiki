@@ -82,8 +82,8 @@ HelloWorldController.prototype.echoInput = function () {
    * or an object (e.g., an Error object or regular object object) to
    * signify an error. 
    *
-   * Can use blueprint.errors.HttpError to control status code and 
-   * error message.
+   * Use blueprint.errors.HttpError to control status code and error 
+   * message.
    */
   
   return {
