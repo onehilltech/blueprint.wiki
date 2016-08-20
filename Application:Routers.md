@@ -30,7 +30,7 @@ module.exports = exports = {
     get : { view: 'homepage' },
     post: { action: 'HelloWorldController@echoInput' },  
     
-    /inner: {
+    '/inner': {
       get: { /* reaction goes here */ }
     }
   }
