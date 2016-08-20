@@ -37,6 +37,11 @@ module.exports = exports = {
 };
 ```
 
+If the reaction calls a method on controller located in a subdirectory,
+then use the fully qualified name of the controller based on its subdirectory
+nesting. For example, `echoInput` in `a.b.c.HelloWorldController` is referenced as 
+`a.b.c.HelloWorldController@echoInput` in the router definition.
+
 **Parameters.**
 
 Happy Coding!
