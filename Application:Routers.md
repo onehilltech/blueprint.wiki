@@ -1,21 +1,23 @@
-### Overview
+## Overview
 
 Routers define the paths accessible to a client, and direct client requests to
 methods on a [[controller|Application:Controllers]]. 
 
-### Location
+## Location
 
 All routers are located in `app/routers` directory. Router files must have the 
 suffix `Router.js`. Routers can be located in subdirectories, which becomes the
 base path for its routes. For example, `app/routers/v1/CommentsRouter.js` 
 will have a base path of `/v1`.
 
-### Defining a router
+## Defining a router
 
 Routers are defined by exporting an object that contains the blueprint for 
 building and integrating the router into the application. 
 
-**Paths.** Paths are keys in the object definition that begin with `/`. The
+### Paths
+
+Paths are keys in the object definition that begin with `/`. The
 value of a path is an object. The object defines the allowed HTTP methods
 (e.g., get, put, post, or delete), and additional paths. HTTP methods must
 define a reaction object. The reaction object can either return a view, or
@@ -42,7 +44,9 @@ then use the fully qualified name of the controller based on its subdirectory
 nesting. For example, `echoInput` in `app/controllers/a/b/c/HelloWorldController` 
 is referenced as `a.b.c.HelloWorldController@echoInput` in the router definition.
 
-**Parameters.** Parameters are keys in the object definition that begin with `:`. 
+### Parameters
+
+Parameters are keys in the object definition that begin with `:`. 
 The value of a parameter is an object. The object either defines the property on
 the `req` object to set, or a method on the controller to invoke. In the latter
 case, the controller method must return a function suitable for [Express.js router.param]
