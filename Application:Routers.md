@@ -15,7 +15,7 @@ will have a base path of `/v1`.
 Routers are defined by exporting an object that contains the blueprint for 
 building and integrating the router into the application. 
 
-*Paths.*
+**Paths.**
 
 ```javascript
 module.exports = exports = {
@@ -25,6 +25,6 @@ module.exports = exports = {
 }
 ```
 
-*Parameters.*
+**Parameters.**
 
 Happy Coding!
