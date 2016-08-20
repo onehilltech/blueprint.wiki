@@ -12,6 +12,19 @@ will have a base path of `/v1`.
 
 ### Defining a router
 
+Routers are defined by exporting an object that contains the blueprint for 
+building and integrating the router into the application. 
 
+*Paths.*
+
+```javascript
+module.exports = exports = {
+  '/helloworld': {
+
+  }
+}
+```
+
+*Parameters.*
 
 Happy Coding!
