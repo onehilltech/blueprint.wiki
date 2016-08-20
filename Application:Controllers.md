@@ -36,6 +36,16 @@ blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 module.exports = exports = HelloWorldController;
 ```
 
+### Binding Methods on a Controller
+
+Binding methods on a controller are methods designated for binding to 
+routes. Using the source code above, let's assume `getHomePage` is a
+binding method. There are two methods for implementing binding methods
+in [Blueprint.js](https://github.com/onehilltech/blueprint).
+
+** Express.js compatible**
+
+** Blueprint.js compatible**
+
 In this example, `getHomePage` is a binding method.
 
-### Binding Methods on a Controller
