@@ -50,7 +50,11 @@ or an array of Express.js
 [middleware functions](https://expressjs.com/en/guide/writing-middleware.html). 
 
 ```javascript
-
+HelloWorldController.prototype.getHomePage = function () {
+  return function (req, res) {
+    // add implementation here
+  };
+}
 ```
 
 **Validate, sanitize, execute**.
