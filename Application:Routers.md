@@ -18,7 +18,13 @@ building and integrating the router into the application.
 ### Paths
 
 Paths are keys in the object definition that begin with `/`. The
-value of a path is an object. The object defines the allowed HTTP methods
+value of a path can be one of the following:
+
+* An [Express.js middleware](https://expressjs.com/en/guide/writing-middleware.html) function;
+* An array of [Express.js middleware](https://expressjs.com/en/guide/writing-middleware.html) functions; or
+* An object definition
+
+In the object definition case, the object defines the allowed HTTP methods
 (e.g., get, put, post, or delete), and additional paths. HTTP methods must
 define a reaction object. The reaction object can either return a view, or
 call a method on a controller.
