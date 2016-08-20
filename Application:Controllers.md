@@ -73,5 +73,20 @@ each binding method. [Blueprint.js](https://github.com/onehilltech/blueprint)
 address this problem by allowing binding methods to return an object where 
 each concern is separate.
 
-In this example, `getHomePage` is a binding method.
+```javascript
+HelloWorldController.prototype.echoInput = function () {
+  return {
+    validate: function (req, callback) {
 
+    },
+
+    sanitize: function (req, callback) {
+
+    },
+
+    execute: function (req, res, callback) {
+
+    }
+  };
+}
+```
