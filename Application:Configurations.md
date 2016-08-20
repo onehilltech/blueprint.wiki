@@ -24,8 +24,11 @@ module.exports = exports = {
 
 ### Accessing a configuration
 
-You access the configuration though the `app.configs` property. It is
-best practice to access `app.configs` after the application is initialized.
+You access the configuration though the `app.configs` property. Each configuration
+module is a property on `app.configs`.
+
+It is best practice to access `app.configs` after the application is initialized.
+This is accomplished by [[listening|Messaging%3AListeners]] for the `app.init` event.
 For example, the code snippet below shows how to access the Facebook API
 key from the configuration above:
 
@@ -36,6 +39,7 @@ key from the configuration above:
 
 var apiKey;
 
+// Register a listener for the app.init event.
 blueprint.once ('app.init', function (app) {
   apiKey = app.configs.facebook.api_key;
 });
@@ -43,6 +47,5 @@ blueprint.once ('app.init', function (app) {
 // ...
 
 ```
-
 
 Happy Coding!
