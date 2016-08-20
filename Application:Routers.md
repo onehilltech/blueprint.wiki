@@ -88,6 +88,7 @@ module.exports = exports = {
     get : { action: 'MessageController@getMessages' },
     post: { action: 'MessageController@createMessage' },  
     
+    // access: req.params.messageId
     '/:messageId': {
       get   : { action: 'MessageController@getMessage' }
       delete: { action: 'MessageController@deleteMessage' }
