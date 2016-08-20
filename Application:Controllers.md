@@ -78,6 +78,11 @@ simplifies the validation and sanitization process.
 ```javascript
 HelloWorldController.prototype.echoInput = function () {
   return {
+    /**
+     * The callback function returns either null to signify no error,
+     * or an object (e.g., an Error object or regular object object) to
+     * signify an error. 
+     */
     validate: function (req, callback) {
       req.checkBody ('name', 'Missing name parameter').notEmpty ();
       req.checkBody ('age', 'Missing age').notEmpty ().isInt ({min: 0});
@@ -96,5 +101,3 @@ HelloWorldController.prototype.echoInput = function () {
   };
 }
 ```
-
-The `validate` and `sanitize` properties are optional. The `execute` properties is required.
