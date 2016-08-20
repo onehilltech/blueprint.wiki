@@ -1,12 +1,12 @@
-### Overview
+## Overview
 
 Views are text-based responses dynamically generated (or rendered) on the server from a template, and then sent to the client.
  
-### Location
+## Location
 
 All views are located in `app/views` directory.
 
-### Defining a view
+## Defining a view
 
 [Blueprint](https://github.com/onehilltech/blueprint) uses 
 [consolidate.js](https://github.com/tj/consolidate.js) template engine
@@ -23,7 +23,7 @@ For example, `.ejs` corresponds to [ejs](https://github.com/visionmedia/ejs),
 `.mustache` corresponds to [mustache](https://github.com/janl/mustache.js), and
 `.pug` or `.jade` corresponds to [pug](https://github.com/pugjs/pug). 
 
-### Using the view
+## Using the view
 
 There are two approaches to use a view. First approach is to specify the
 view within a router. 
@@ -54,7 +54,7 @@ HelloWorldController.prototype.getWelcomePage = function () {
 The second approach is the current approach in [Express.js](https://expressjs.com),
 and is good when rendering a template based on dynamic data.
 
-### Defining the application view engines
+## Defining the Application View Engines
 
 One or more engines must be specified on an [Express.js](https://expressjs.com)
 application using the `app.engine(ext, render)` method. 
