@@ -82,6 +82,12 @@ HelloWorldController.prototype.echoInput = function () {
      * The callback function returns either null to signify no error,
      * or an object (e.g., an Error object or regular object object) to
      * signify an error. 
+     *
+     * If there is a validation error, then status code 400 is returned to
+     * the client.
+     *
+     * Can use blueprint.errors.HttpError to control status code and 
+     * error message.
      */
     validate: function (req, callback) {
       req.checkBody ('name', 'Missing name parameter').notEmpty ();
