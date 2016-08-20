@@ -43,9 +43,9 @@ routes. Using the source code above, let's assume `getHomePage` is a
 binding method. There are two methods for implementing binding methods
 in [Blueprint.js](https://github.com/onehilltech/blueprint).
 
-** Express.js compatible**
+**Express.js compatible**
 
-** Blueprint.js compatible**
+**Blueprint.js compatible**
 
 In this example, `getHomePage` is a binding method.
 
