@@ -9,9 +9,10 @@ All views are located in `app/views` directory.
 ### Defining a view
 
 [Blueprint](https://github.com/onehilltech/blueprint) uses 
-[consolidate.js](https://github.com/tj/consolidate.js) template engine. 
-This means views can be defined using any template engine support by 
-[consolidate.js](https://github.com/tj/consolidate.js), such as:
+[consolidate.js](https://github.com/tj/consolidate.js) template engine
+to render views. This means views can be defined using any template engine 
+supported by [consolidate.js](https://github.com/tj/consolidate.js), such 
+as:
 
 * [ejs](https://github.com/visionmedia/ejs)
 * [mustache](https://github.com/janl/mustache.js)
