@@ -40,7 +40,7 @@ The second approach is the manually render the view from the controller
 as the response as shown in the example below.
 
 ```javascript
-HelloWorldController.prototype.getPage = function () {
+HelloWorldController.prototype.getWelcomePage = function () {
   return function (req, res) {
     User.findById (req.user, function (err, user) {
       if (!err) return res.status (500).json ({errors: 'Failed to locate user'});
