@@ -9,9 +9,9 @@ COMING SOON
 * [[Models|Application:Models]]
 * [[Views|Application:Views]]
 * [[Controllers|Application:Controllers]]
-* * [[ResourceControllers|Application:Resources#Controllers]]
+  * [[ResourceControllers|Application:Resources#Controllers]]
 * [[Routers|Application:Routers]]
-* * [[ResourceRouters|Application:Resources#Routers]]
+  * [[ResourceRouters|Application:Resources#Routers]]
 * [[Configurations|Application:Configurations]]
 
 ### Messaging Framework
