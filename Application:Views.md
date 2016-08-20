@@ -50,6 +50,6 @@ application using the `app.engine(ext, render)` method.
 [Blueprint.js](https://github.com/onehilltech/blueprint) addresses this requirements
 by auto-detecting the different kinds of views in the application, including imported 
 [Blueprint.js](https://github.com/onehilltech/blueprint) modules, at load-time. It is
-therefore important that the [extensions of the views match the target view engine](#defining-a-view).
+therefore important that the [extension of each view matches the target view engine](#defining-a-view).
 
 Happy Coding!
