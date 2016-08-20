@@ -63,7 +63,7 @@ HelloWorldController.prototype.getHomePage = function () {
 ### Validate, Sanitize, and Execute (VaSE) Approach
 
 The preferred method is to return an object
-that allows you to validate, sanitize, and execute a request. This method
+that allows you to validate, sanitize, and execute (VaSE) a request. This method
 is specific to the [Blueprint.js](https://github.com/onehilltech/blueprint)
 framework. It originated from the need to:
 
