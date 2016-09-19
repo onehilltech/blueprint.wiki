@@ -73,10 +73,12 @@ module.exports = exports = {
       // see options for express-validator
     },
     bodyParser : { 
-      // see options for each factory body-parser
+      // see options for each factory body-parser where each factory
+      // is a property, and options for the factory make up the object.
 
-      json: {  },
-      urlencoded: { },
+      json: {  
+        // options for the json factory
+      }
 
       // ...
     },
