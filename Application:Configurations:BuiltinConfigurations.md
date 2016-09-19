@@ -106,8 +106,23 @@ module.exports = exports = {
 Database Configuration
 ----------------------
 
+The database configuration defines how to configure the underlying 
+mongoose connection used when connecting to mongodb. See 
+[mongoose connections](http://mongoosejs.com/docs/connections.html) for 
+more details.
+
 ### Location
 
     apps/configs/database.config.js
 
-### Details
+### Definition
+
+```javascript
+module.exports = exports = {
+  connstr:        // database connection string
+
+  options : {
+    // options passed to mongoose.connect ()
+  }
+};
+```
