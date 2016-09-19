@@ -57,7 +57,7 @@ module.exports = exports = {
   // loaded by default, which you can only change the options used when 
   // loading the middleware:
   //
-  // = morgan ({})
+  // = morgan (format, options)
   // = bodyParser ({json: {}, urlencoded: {extended: false}})
   // = validator ({})
   //
@@ -74,8 +74,8 @@ module.exports = exports = {
     passport   : {  },
 
     morgan: {
-      format: 'dev',
-      immediate: true
+      format: 'dev',    // format passed to morgan constructor
+      immediate: true   // options passed to morgan constructor
     },
 
     session: {
