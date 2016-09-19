@@ -16,7 +16,7 @@ application at run-time.
 
 ### Location
 
-    apps/configs/app.config.js
+    app.config.js
 
 ### Definition
 
@@ -37,7 +37,7 @@ in order of best practices.
 
 ### Location
 
-    apps/configs/server.config.js
+    server.config.js
 
 ### Definition
 
@@ -113,7 +113,7 @@ more details.
 
 ### Location
 
-    apps/configs/database.config.js
+    database.config.js
 
 ### Definition
 
