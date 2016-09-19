@@ -80,7 +80,12 @@ module.exports = exports = {
 
       // ...
     },
-    passport   : {  },
+    passport   : {  
+      session: {
+        // enabled if optional session middleware enabled; see 
+        // options for passport.session ()
+      }
+    },
 
     morgan: {
       format: 'dev',    // format passed to morgan constructor
