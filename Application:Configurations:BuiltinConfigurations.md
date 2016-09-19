@@ -11,8 +11,26 @@ application:
 Application Configuration
 --------------------------
 
+### Location
+
+    apps/configs/app.config.js
+
+### Details
+
 Server Configuration
 ---------------------
 
+### Location
+
+    apps/configs/server.config.js
+
+### Details
+
 Database Configuration
 ----------------------
+
+### Location
+
+    apps/configs/database.config.js
+
+### Details
