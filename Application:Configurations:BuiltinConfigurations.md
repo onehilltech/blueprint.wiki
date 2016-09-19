@@ -69,8 +69,17 @@ module.exports = exports = {
   // = passport
 
   middleware : {
-    validator  : { },
-    bodyParser : { json : { } },
+    validator  : { 
+      // see options for express-validator
+    },
+    bodyParser : { 
+      // see options for each factory body-parser
+
+      json: {  },
+      urlencoded: { },
+
+      // ...
+    },
     passport   : {  },
 
     morgan: {
