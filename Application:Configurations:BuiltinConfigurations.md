@@ -26,6 +26,15 @@ Server Configuration
 
 ### Details
 
+The application configuration contains properties for configuring the 
+application at run-time.
+
+```javascript
+module.exports = exports = {
+  name:  `name-goes-here`     // name of the application
+}
+```
+
 Database Configuration
 ----------------------
 
