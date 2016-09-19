@@ -89,8 +89,8 @@ module.exports = exports = {
 
     morgan: {
       format: 'dev',    // format passed to morgan constructor
-      options: {        // optional options passed to morgan constructor
-        immediate: true   
+      options: {        
+        // see options for morgan constructor   
       }
     },
 
