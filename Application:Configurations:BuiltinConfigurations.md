@@ -109,7 +109,8 @@ Database Configuration
 The database configuration defines how to configure the underlying 
 mongoose connection used when connecting to mongodb. See 
 [mongoose connections](http://mongoosejs.com/docs/connections.html) for 
-more details.
+more details. Future iterations will support multiple database connection
+configurations.
 
 ### Location
 
