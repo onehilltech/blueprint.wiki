@@ -11,28 +11,62 @@ application:
 Application Configuration
 --------------------------
 
+The application configuration contains properties for configuring the 
+application at run-time.
+
 ### Location
 
     apps/configs/app.config.js
 
-### Details
-
-Server Configuration
----------------------
-
-### Location
-
-    apps/configs/server.config.js
-
-### Details
-
-The application configuration contains properties for configuring the 
-application at run-time.
+### Definition
 
 ```javascript
 module.exports = exports = {
   name:  `name-goes-here`     // name of the application
 }
+```
+
+Server Configuration
+---------------------
+
+The server configuration details how to configure the underlying
+Express.js framework, including its middleware. 
+
+### Location
+
+    apps/configs/server.config.js
+
+### Definition
+
+```javascript
+ protocols: {                      // The different protocols accepted
+    http: {
+      port: 8080                   // Default is 5000 if no http present
+    }
+    https: {                       // See https.createServer valid options
+      
+    }
+  },
+
+  middleware : {
+    validator  : { },
+    bodyParser : { json : { } },
+    passport   : {  },
+
+    morgan: {
+      format: 'dev',
+      immediate: true
+    },
+
+    session: {
+      cookie: {
+        secure: false
+      },
+      secret: "123abc",
+      resave: true,
+      saveUninitialized: true
+    }
+  }
 ```
 
 Database Configuration
