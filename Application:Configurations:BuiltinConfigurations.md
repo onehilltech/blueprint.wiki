@@ -39,14 +39,27 @@ Express.js framework, including its middleware.
 ### Definition
 
 ```javascript
- protocols: {                      // The different protocols accepted
+module.exports = exports = {
+  // The different protocols accepted by the server
+  protocols: { 
     http: {
-      port: 8080                   // Default is 5000 if no http present
+      port: 8080    // Default is 5000 if no http present
     }
-    https: {                       // See https.createServer valid options
-      
+    https: {
+      // See https.createServer valid options
     }
   },
+
+  // Middleware loaded by the server. The following middleware are always
+  // loaded by default, which you can only change the options used when 
+  // loading the middleware:
+  //
+  // = morgan ({})
+  // = bodyParser ({json: {}, urlencoded: {extended: false}})
+  // = validator ({})
+  //
+  // The following middleware are integrated, but only enabled if a 
+  // configuration is defined:
 
   middleware : {
     validator  : { },
@@ -67,6 +80,7 @@ Express.js framework, including its middleware.
       saveUninitialized: true
     }
   }
+};
 ```
 
 Database Configuration
