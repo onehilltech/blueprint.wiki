@@ -40,7 +40,7 @@ key from the configuration above:
 var apiKey;
 
 // Register a listener for the app.init event.
-blueprint.once ('app.init', function (app) {
+blueprint.on ('app.init', function (app) {
   apiKey = app.configs.facebook.api_key;
 });
 
