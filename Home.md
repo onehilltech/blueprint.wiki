@@ -14,7 +14,7 @@ COMING SOON
 * [[Routers|Application:Routers]]
   * [[ResourceRouters|Application:Resources#Routers]]
 * [[Configurations|Application:Configurations]]
-  * [[Builtin Configurations|Application:Configurations:BuiltinConfigurations]]
+  * [[Built-in Configurations|Application:Configurations:BuiltinConfigurations]]
 
 ### Messaging Framework
 
