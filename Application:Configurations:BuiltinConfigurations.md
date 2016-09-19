@@ -81,12 +81,7 @@ module.exports = exports = {
     },
 
     session: {
-      cookie: {
-        secure: false
-      },
-      secret: "123abc",
-      resave: true,
-      saveUninitialized: true
+      // see options for express-session
     }
   }
 };
