@@ -30,7 +30,10 @@ Server Configuration
 ---------------------
 
 The server configuration details how to configure the underlying
-Express.js framework, including its middleware. 
+[Express.js](https://expressjs.com) framework, including its middleware. 
+The ordering of the integrated middleware does not matter as 
+[Blueprint.js](https://github.com/onehilltech/blueprint) initializes it 
+in order of best practices.
 
 ### Location
 
@@ -60,6 +63,10 @@ module.exports = exports = {
   //
   // The following middleware are integrated, but only enabled if a 
   // configuration is defined:
+  //
+  // = cookies
+  // = session
+  // = passport
 
   middleware : {
     validator  : { },
