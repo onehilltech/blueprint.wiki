@@ -100,7 +100,8 @@ HelloWorldController.prototype.echoInput = function () {
      * If there is a validation error, then status code 400 is returned to
      * the client.
      *
-     * This can also be a express-validator schema definition.
+     * This can also be a express-validator schema definition:
+     * validate: { // schema goes here }
      */
     validate: function (req, callback) {
       req.checkBody ('name', 'Missing name parameter').notEmpty ();
