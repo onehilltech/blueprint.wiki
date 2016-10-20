@@ -9,6 +9,8 @@
 * [[Configurations|Application:Configurations]]
   * [[Built-in Configurations|Application:Configurations:BuiltinConfigurations]]
 
+### Application Concepts
+
 * [[Resources|Application:Resources]]
 
 ### Messaging Framework
