@@ -6,9 +6,10 @@
 * [[Views|Application:Views]]
 * [[Controllers|Application:Controllers]]
 * [[Routers|Application:Routers]]
-* [[Resources|Application:Resources]]
 * [[Configurations|Application:Configurations]]
   * [[Built-in Configurations|Application:Configurations:BuiltinConfigurations]]
+
+* [[Resources|Application:Resources]]
 
 ### Messaging Framework
 
