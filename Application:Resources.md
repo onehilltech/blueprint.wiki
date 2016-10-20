@@ -97,16 +97,43 @@ resource controller. You define a resource in the router definition
 file.
 
 ```javascript
+// app/routers/MessageRouter.js
+
 module.exports = {
   '/messages': {
     resource: {
       controller: 'MessageController',
-      allow: ['create', 'getOne', 'getAll', 'update', 'delete'],  // optional
-      deny: ['create', 'getOne', 'getAll', 'update', 'delete'],   // optional
+
+      // optional list of operations to allow
+      allow: ['create', 'getOne', 'getAll', 'update', 'delete'], 
+
+      // optional list of operations to disallow
+      deny: ['create', 'getOne', 'getAll', 'update', 'delete'],
     }
   }
 };
 ```
 
-The only difference is that in
+The only difference is that instead of binding the methods to actions on
+the controller, you just use the `resource` property. The `resource` property
+must define a `controller` property, which is the name of the target resource
+controller. Lastly, you can optional specify what methods on the resource
+controller are supported via blacklisting or whitelisting. Any methods not
+support will return 404 status code.
 
+It is also possible to define sub-routes based on the resource controller
+routes. Just make sure you include the resource id as a parameter in the 
+router. 
+
+```javascript
+  '/messages': {
+    resource: { controller: 'MessageController' },
+    '/:messageId': {
+      '/comment': { 
+        post: { action: 'MessageController@postComment' }
+      }
+    },
+  }
+```
+
+Happy Coding!
