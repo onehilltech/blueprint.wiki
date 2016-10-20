@@ -53,6 +53,7 @@ MessageController.prototype.__defineGetter__ ('resourceId', function () {
 MessageController.prototype.create = function () {
   // create a new resource
 }
+
 MessageController.prototype.get = function () {
   // get a single resource
 }
