@@ -81,7 +81,7 @@ id will be available via `req.params.messageId`.
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) does not 
 provide a default resource controller implementation. This is because
-the implementation of a controller is heavily depending on the data
+the implementation of a controller is dependent on the target data
 model. For example, a resource controller for accessing a model 
 store in [MongoDB](https://github.com/onehilltech/blueprint-mongodb/blob/master/lib/ResourceController.js)
 will be different from a resource controller for access a model 
