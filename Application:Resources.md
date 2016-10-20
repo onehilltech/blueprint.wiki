@@ -26,6 +26,49 @@ are expected to implement the following methods:
 | update  | PUT         | Update a resource        | /:id       |
 | delete  | DELETE      | Delete a resource        | /:id       |
 
+The resource controller is also expected to define the property `resourceId`,
+which corresponds to the `:id` parameter used by the resource router when
+mapping the individual routes to the controller. Here is an example
+resource controller for messages:
+
+```javascript
+'use strict';
+
+var blueprint = require ('@onehilltech/blueprint')
+
+function MessageResourceController () {
+  blueprint.Controller.call (this);
+}
+
+blueprint.controller (MessageController);
+
+module.exports = MessageController;
+
+MessageController.prototype.__defineGetter__ ('resourceId', function () {
+  return 'messageId';
+});
+
+MessageController.prototype.create = function () {
+  // create a new resource
+}
+MessageController.prototype.get = function () {
+  // get a single resource
+}
+
+MessageController.prototype.getAll = function () {
+  // query a list of resources
+}
+
+MessageController.prototype.update = function () {
+  // update a single resource
+}
+
+MessageController.prototype.delete = function () {
+  // delete a single resource
+}
+
+```
+
 Each controller method will correspond to a HTTP verb exposed by
 a [resource controller](#defining-the-resource-router). Each method on
 the controller is expected to either create a model, retrieve one or
@@ -44,3 +87,22 @@ models, however, will implement the expected interface in the
 table above.
 
 ### Defining the Resource Router
+
+The resource router exposes the entry point to a resource via a 
+resource controller. You define a resource in the router definition
+file.
+
+```javascript
+module.exports = {
+  '/messages': {
+    resource: {
+      controller: 'MessageController',
+      allow: ['create', 'getOne', 'getAll', 'update', 'delete'],  // optional
+      deny: ['create', 'getOne', 'getAll', 'update', 'delete'],   // optional
+    }
+  }
+};
+```
+
+The only difference is that in
+
