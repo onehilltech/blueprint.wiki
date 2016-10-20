@@ -32,6 +32,8 @@ mapping the individual routes to the controller. Here is an example
 resource controller for messages:
 
 ```javascript
+// app/controllers/MessageResourceController.js
+
 'use strict';
 
 var blueprint = require ('@onehilltech/blueprint')
@@ -74,7 +76,8 @@ a [resource controller](#defining-the-resource-router). Each method on
 the controller is expected to either create a model, retrieve one or
 more models, update an existing model, or delete a model. For methods
 that access a single resource (i.e., those with `:id`), then id is 
-expected to be available via `req.params`.
+expected to be available via `req.params`. In the example above, the
+id will be available via `req.params.messageId`.
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) does not 
 provide a default resource controller implementation. This is because
