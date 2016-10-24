@@ -13,3 +13,7 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 ## Documentation
 
 * [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - Swagger
+
+## Cloud Messaging
+
+* [blueprint-cloud-messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
