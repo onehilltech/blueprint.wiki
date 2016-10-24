@@ -4,12 +4,12 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 ## Authentication
 
-* [Swagger UI](https://github.com/onehilltech/blueprint/gatekeeper)
+* [blueprint-mongodb] - Token-based authentication
 
 ## Data Models
 
-* [Swagger UI](https://github.com/onehilltech/blueprint/blueprint-mongodb)
+* [blueprint-mongodb](https://github.com/onehilltech/blueprint-mongodb) - MongoDB support via Mongoose
 
 ## Documentation
 
-* [Swagger UI](https://github.com/onehilltech/blueprint/blueprint-swagger)
+* [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - Swagger
