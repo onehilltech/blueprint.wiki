@@ -1,0 +1,27 @@
+## Overview
+
+[Blueprint.js](https://github.com/onehilltech/blueprint) has a built-in messaging
+frameworks that allows you to design asynchronous and reactive web application.
+The messaging framework is similar to [events in Node.js](https://nodejs.org/api/events.html),
+but events are handled asynchronously. This design approach allows controllers to 
+fire off events without waiting to commence background tasks, returning control
+as quick as possible to the client.
+
+The messaging framework consists of [messengers](#sending-messages-to-listeners)
+and [listeners](#defining-listeners-to-receive-messages). 
+
+One key feature of the messaging framework is messengers can communicate with 
+listeners in different Blueprint.js modules (i.e., inter-module communcation). 
+This allows modules to be loosely coupled with other modules in an application,
+and react to module events without the source module knowing what module is 
+dependent on its behavior. 
+
+## Location
+
+It varies depending on the part of the messaging framework used.
+
+## Sending messages to listeners
+
+## Defining listeners to receive messages
+
+
