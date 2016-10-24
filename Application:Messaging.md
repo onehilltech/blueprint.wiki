@@ -46,4 +46,4 @@ messaging.emit ('example-event', arg1, args);
 | Event        | Description |
 |--------------|-------------|
 | `app.init`   | Emitted when the application is initialized |
-* `app.start`  | Emitted when the application has started |
+| `app.start`  | Emitted when the application has started |
