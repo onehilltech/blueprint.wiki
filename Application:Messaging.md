@@ -41,7 +41,7 @@ messaging.emit ('example-event', arg1, args);
 
 
 
-### Pre-defined Events
+## Pre-defined Events
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) has several built-in events emitted
 by the application framework.
