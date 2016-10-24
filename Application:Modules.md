@@ -42,29 +42,28 @@ them.
 ## Using artifacts from a module
 
 The artifacts from a module are merged with those from the application 
-and are available via 
+and are available via:
 
 ```javascript
 app.<artifact>.
 ```
 
 For example, to access the models from a module named `example-module`, you can
-access it directly via 
+access it directly via:
 
 ```javascript
 app.models
 
 ```
  
-This implies that artifacts of the same name will overwrite each other.
-
-To access an artifact from a specific module, use 
+This implies that artifacts of the same name will overwrite each other. To access 
+an artifact from a specific module, use:
 
 ```javascript
-app.modules[module-name].<artifact>
+app.modules[<module-name>].<artifact>
 ```
 
-For example, the model from the previous example can be access via
+For example, the model from the previous example can be access via:
 
 ```javascript
 app.modules['example-module'].models
