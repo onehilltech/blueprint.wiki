@@ -39,6 +39,8 @@ When the [Blueprint.js](https://github.com/onehilltech/blueprint) application is
 it will automatically detect all modules from the dependencies in `package.json` and load
 them.
 
+## Configuring a module
+
 ## Using artifacts from a module
 
 The artifacts from a module are merged with those from the application 
@@ -78,7 +80,7 @@ respond to events of interest. This makes it possible for the application
 to communicate with a module, or the module to react when other modules
 emit events of interest.
 
-### Configuration
+### Configurations
 
 Configuration files in a module are not loaded by the application. Moreover,
 they are not to be installed by npm, as `app/configs` should always be listed
