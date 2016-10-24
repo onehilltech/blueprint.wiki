@@ -28,3 +28,13 @@ to initialize an application as a module:
 Now, just push the application to its target repo, and publish the application
 on [npm](https://www.npmjs.com) for easy access.
 
+## Installing a module
+
+Installing a [Blueprint.js](https://github.com/onehilltech/blueprint) module is as
+easy as installing a node module:
+
+    npm install [name-of-module] --save
+
+When the [Blueprint.js](https://github.com/onehilltech/blueprint) application is started,
+it will automatically detect all modules from the dependencies in `package.json` and load
+them.
