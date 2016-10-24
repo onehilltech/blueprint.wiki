@@ -12,9 +12,9 @@ and [listeners](#defining-listeners-to-receive-messages).
 
 One key feature of the messaging framework is messengers can communicate with 
 listeners in different Blueprint.js modules (i.e., inter-module communcation). 
-This allows modules to be loosely coupled with other modules in an application,
-and react to module events without the source module knowing what module is 
-dependent on its behavior. 
+This allows modules to be loosely coupled with other modules in an application.
+It also allows listening modules to react to module events without the source 
+module knowing the listening module is dependent on its behavior. 
 
 ## Location
 
