@@ -31,7 +31,7 @@ var blueprint = require ('@onehilltech/blueprint')
 
 ```
 
-To send an message to one or more registered listeners, use the `emit(ev, [, ...args])` method:
+To send an message to one or more registered listeners, use the `emit(ev, [, ...args])` method.
 
 ```
 messaging.emit ('example-event', arg1, args);
