@@ -9,7 +9,7 @@
 * [[Configurations|Application:Configurations]]
   * [[Built-in Configurations|Application:Configurations:BuiltinConfigurations]]
 
-### Application Topics
+### Advanced Topics
 
 * [[Resources|Application:Resources]]
 * [[Messaging Framework|Application:Messaging]]
