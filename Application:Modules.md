@@ -78,3 +78,8 @@ respond to events of interest. This makes it possible for the application
 to communicate with a module, or the module to react when other modules
 emit events of interest.
 
+### Configuration
+
+Configuration files in a module are not loaded by the application. Moreover,
+they are not to be installed by npm, as `app/configs` should always be listed
+in `.npmignore`.
