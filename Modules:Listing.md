@@ -12,7 +12,7 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 ## Documentation
 
-* [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - Swagger
+* [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - generate and view Swagger specification from application
 
 ## Messaging
 
