@@ -22,6 +22,20 @@ It varies depending on the part of the messaging framework used.
 
 ## Sending messages to listeners
 
+You access the messaging framework through `blueprint.messaging`.
+
+```javascript
+var blueprint = require ('@onehilltech/blueprint')
+  , messaging = blueprint.message
+  ;
+
+```
+
+To send an message to one or more registered listeners, use the `emit(ev, [, ...args])` method:
+
+```
+messaging.emit ('example-event', arg1, args);
+```
 
 ## Defining listeners to receive messages
 
