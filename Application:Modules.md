@@ -73,3 +73,8 @@ app.modules['example-module'].models
 
 ### Listeners
 
+Listeners in a module are automatically loaded by the application, and
+respond to events of interest. This makes it possible for the application
+to communicate with a module, or the module to react when other modules
+emit events of interest.
+
