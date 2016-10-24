@@ -4,7 +4,7 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 ## Authentication
 
-* [blueprint-mongodb] - Token-based authentication
+* [gatekeeper](https://github.com/onehilltech/gatekeeper) - Token-based authentication
 
 ## Data Models
 
