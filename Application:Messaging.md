@@ -20,7 +20,7 @@ module knowing the listening module is dependent on its behavior.
 
 It varies depending on the part of the messaging framework used.
 
-## Sending messages to listeners
+## Sending events to listeners
 
 You access the messaging framework through `blueprint.messaging`.
 
@@ -37,6 +37,13 @@ To send an message to one or more registered listeners, use the `emit(ev, [, ...
 messaging.emit ('example-event', arg1, args);
 ```
 
-## Defining listeners to receive messages
+## Defining listeners to receive events
 
 
+
+### Pre-defined Events
+
+| Event        | Description |
+|--------------|-------------|
+| `app.init`   | Emitted when the application is initialized |
+* `app.start`  | Emitted when the application has started |
