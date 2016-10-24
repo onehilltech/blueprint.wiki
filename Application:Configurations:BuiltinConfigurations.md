@@ -6,7 +6,6 @@ application:
 
 * [Application Configuration](#application-configuration)
 * [Server Configuration](#server-configuration)
-* [Database Configuration](#database-configuration)
 
 Application Configuration
 --------------------------
@@ -99,31 +98,6 @@ module.exports = exports = {
     session: {
       // see options for express-session
     }
-  }
-};
-```
-
-Database Configuration
-----------------------
-
-The database configuration defines how to configure the underlying 
-mongoose connection used when connecting to mongodb. See 
-[mongoose connections](http://mongoosejs.com/docs/connections.html) for 
-more details. Future iterations will support multiple database connection
-configurations.
-
-### Location
-
-    database.config.js
-
-### Definition
-
-```javascript
-module.exports = exports = {
-  connstr:        // database connection string
-
-  options : {
-    // options passed to mongoose.connect ()
   }
 };
 ```
