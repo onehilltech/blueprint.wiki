@@ -20,7 +20,7 @@ application that has been marked as a module.
 [Blueprint.js](https://github.com/onehilltech/blueprint) modules have `blueprint-module`
 as a keyword `package.json` file.
 
-You can use the [blueprint-cli](https://github.com/onehilltech/blueprint-cli] 
+You can use the [blueprint-cli](https://github.com/onehilltech/blueprint-cli)
 to initialize an application as a module:
 
     blueprint module init
