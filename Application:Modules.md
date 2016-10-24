@@ -38,3 +38,5 @@ easy as installing a node module:
 When the [Blueprint.js](https://github.com/onehilltech/blueprint) application is started,
 it will automatically detect all modules from the dependencies in `package.json` and load
 them.
+
+## Using artifacts from a module
