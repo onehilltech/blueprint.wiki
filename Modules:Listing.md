@@ -14,6 +14,6 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 * [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - Swagger
 
-## Cloud Messaging
+## Messaging
 
 * [blueprint-cloud-messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
