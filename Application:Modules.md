@@ -47,7 +47,7 @@ The artifacts from a module are merged with those from the application
 and are available via:
 
 ```javascript
-app.<artifact>.
+app.<artifact>
 ```
 
 For example, to access the models from a module named `example-module`, you can
