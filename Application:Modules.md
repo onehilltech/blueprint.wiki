@@ -40,3 +40,18 @@ it will automatically detect all modules from the dependencies in `package.json`
 them.
 
 ## Using artifacts from a module
+
+The artifacts from a module are merged with those from the application 
+and are available via `app.<artifact>` property. For example, to get
+access to the models from a module named `example-module`, you can
+access it directly via `app.models`. This implies that artifacts 
+of the same name will overwrite each other.
+
+To access an artifact from a specific module, use `app.modules[module-name].<artifact>`.
+For example, the model from the previous example can be access as 
+`app.modules['example-module'].models`
+
+### Routers
+
+### Listeners
+
