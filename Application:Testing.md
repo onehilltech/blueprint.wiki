@@ -9,7 +9,7 @@ start an application, and test different routes.
 blueprint.testing
 ```
 
-## Writing an Integration Testing
+## Writing a Test
 
 Below is an example test using [mocha](https://mochajs.org/), 
 [supertest](https://github.com/visionmedia/supertest), and 
