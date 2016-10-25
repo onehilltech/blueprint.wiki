@@ -32,7 +32,7 @@ describe ('MessageRouter', function () {
 
   describe ('/messages', function () {
     describe ('GET', function () {
-      it ('should get all message in the database', function (done) {
+      it ('should get all messages in the database', function (done) {
         // Use supertest to make a request and check response.
 
         request (blueprint.app.server.app)
