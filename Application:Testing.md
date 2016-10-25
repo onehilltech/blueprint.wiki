@@ -11,6 +11,10 @@ blueprint.testing
 
 ## Writing an Integration Testing
 
+Below is an example test using [mocha](https://mochajs.org/), 
+[supertest](https://github.com/visionmedia/supertest), and 
+[chai](http://chaijs.com/) to test the route `GET /messages`.
+
 ```javascript
 // MessageRouterTest.js
 
