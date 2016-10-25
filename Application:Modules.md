@@ -41,6 +41,9 @@ them.
 
 ## Configuring a module
 
+Module are best configured via a corresponding configuration file located
+in `apps/config`.
+
 ## Using artifacts from a module
 
 The artifacts from a module are merged with those from the application 
