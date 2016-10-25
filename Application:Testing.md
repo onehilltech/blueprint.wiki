@@ -1,11 +1,20 @@
+## Overview
 
-## Integration Testing
+Blueprint.js provide a testing module that makes it easier to 
+start an application, and test different routes.
+
+## Location
+
+```javascript
+blueprint.testing
+```
+
+## Writing an Integration Testing
 
 ```javascript
 // MessageRouterTest.js
 
 var blueprint = require ('@onehilltech/blueprint')
-  , testing   = blueprint.testing
   , request   = require ('supertest')
   , expect    = require ('chai').expect
   ;
@@ -14,7 +23,7 @@ var appPath = /* location of Blueprint.js app */ ;
  
 describe ('MessageRouter', function () {
   before (function (done) {
-    testing.createApplicationAndStart (appPath, done)
+    blueprint.testing.createApplicationAndStart (appPath, done)
   });
 
   describe ('GET /messages', function () {
