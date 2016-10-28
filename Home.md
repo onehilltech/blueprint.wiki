@@ -16,3 +16,7 @@
 * [[Modules|Application:Modules]]
   * [[Module Listing|Modules:Listing]]
 * [[Testing|Application:Testing]]
+
+### Tutorials
+
+* [[Authentication using Passport|Tutorials:Authentication]]
