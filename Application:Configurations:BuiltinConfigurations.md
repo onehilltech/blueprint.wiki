@@ -82,7 +82,7 @@ module.exports = exports = {
       // ...
     },
     passport   : {  
-      session: true
+      session: true     // Set if using sessions in passport
     },
 
     morgan: {
