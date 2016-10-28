@@ -68,14 +68,17 @@ Now, let's define our login page route. This is the page the user will
 be redirected to if they are not logged into the system.
 
 ```javascript
-// app/routers/MainRouter.js
+// app/routers/LoginRouter.js
 
 var passport = require ('passport')
   ;
 
 module.exports = {
   '/login': {
-    post: {action: passport.authenticate ('local', {successRedirect: '/dashboard', failureRedirect: '/login'})}
+    post: {
+      before: [passport.authenticate ('local')],
+      action: 'LoginController@completeLogin'
+    }
   }
 }
 ```
