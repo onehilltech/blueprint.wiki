@@ -18,5 +18,3 @@
 * [[Testing|Application:Testing]]
 
 ### Tutorials
-
-* [[Authentication using Passport|Tutorials:Authentication]]
