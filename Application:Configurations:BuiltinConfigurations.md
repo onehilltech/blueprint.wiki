@@ -82,7 +82,11 @@ module.exports = exports = {
       // ...
     },
     passport: {  
-      session: true     // Set if using sessions in passport
+      // Include if using sessions in passport
+      session: {  
+        serializer: function (user, done) { /* serialize user model to id */ },
+        deserializer: function (id, done) { /* convert id to a user model */ }
+      }     
     },
 
     morgan: {
