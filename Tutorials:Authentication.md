@@ -47,7 +47,7 @@ and installing the local strategy.
 
 var passport      = require ('passport')
   , LocalStrategy = require ('passport-local').Strategy
-  , User          = require ('../../models/User)
+  , User          = require ('../../models/User')
   ;
 
 passport.use (new LocalStrategy (
