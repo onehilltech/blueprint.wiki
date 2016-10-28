@@ -120,7 +120,7 @@ protect. We just add Passport.js to the route definition.
 ```javascript
 module.exports = {
   '/dashboard': {
-    use: [passport.authenticate ('local')],
+    use: [passport.authenticate ('local', {failureRedirect: '/login'})],
     
     // rest of definition
   }
