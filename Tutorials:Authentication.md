@@ -84,7 +84,7 @@ module.exports = {
       action: 'LoginController@completeLogin'
     }
   }
-}
+};
 ```
 
 The router needs to bind to `LoginController@completeLogin` method. So, let's
@@ -108,7 +108,7 @@ LoginController.prototype.completeLogin = function () {
     // `req.user` contains the authenticated user.
     res.redirect ('/users/' + req.user.id);
   }
-}
+};
 ```
 
 ## Protect routes on the application
