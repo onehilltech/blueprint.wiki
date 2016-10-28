@@ -61,3 +61,40 @@ passport.use (new LocalStrategy (
   }
 ));
 ```
+
+## Define your login route
+
+Now, let's define our login page route. This is the page the user will
+be redirected to if they are not logged into the system.
+
+```javascript
+// app/routers/MainRouter.js
+
+var passport = require ('passport')
+  ;
+
+module.exports = {
+  '/login': {
+    use: [passport.authenticate ('local', { successRedirect: '/dashboard',                                                  failureRedirect: '/login' })
+    post: { }
+  }
+}
+```
+
+## Protecting routes on the application
+
+
+We can now protect different routes on the application by adding passport
+to different routers. Say we have the route `/dashboard` that we want to 
+protect. We just add Passport.js to the route definition.
+
+```javascript
+module.exports = {
+  '/dashboard': {
+    use: [passport.authenticate ('local')],
+    
+    // rest of definition
+  }
+};
+
+```
