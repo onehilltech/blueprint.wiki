@@ -83,6 +83,34 @@ module.exports = {
 }
 ```
 
+The router needs to bind to `LoginController@completeLogin` method. So, let's
+create this controller and the corresponding action.
+
+```javascript
+// app/controllers/LoginController.js
+
+var blueprint = require ('@onehilltech/blueprint')
+  ;
+
+module.exports = LoginController;
+
+function LoginController () { }
+
+blueprint.controller (LoginController);
+
+LoginController.prototype.completeLogin = function () {
+  return function (req, res) {
+    // If this function gets called, authentication was successful.
+    // `req.user` contains the authenticated user.
+
+    var url = '/users/' + req.user.id;
+    res.redirect (url);
+  }
+}
+
+
+```
+
 ## Protecting routes on the application
 
 
