@@ -98,7 +98,9 @@ var blueprint = require ('@onehilltech/blueprint')
 
 module.exports = LoginController;
 
-function LoginController () { }
+function LoginController () { 
+  blueprint.BaseController.call (this);
+}
 
 blueprint.controller (LoginController);
 
