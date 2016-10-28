@@ -81,7 +81,7 @@ module.exports = exports = {
 
       // ...
     },
-    passport   : {  
+    passport: {  
       session: true     // Set if using sessions in passport
     },
 
