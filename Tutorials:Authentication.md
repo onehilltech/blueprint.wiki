@@ -1,0 +1,63 @@
+Every [Blueprint.js](https://github.com/onehilltech/blueprint) application 
+has the option of enabling [Passport.js](http://passportjs.org/) 
+to handle authentications. This tutorial will show you how to enable 
+[Passport.js](http://passportjs.org), authenticate users, and protect 
+different routes using username and passwords.
+
+# Define your User model
+
+Create a User model that will store the username and password for persons that
+can access your application.
+
+```javascript
+// app/models/User.js
+
+var mongodb = require ('@onehilltech/blueprint-mongodb')
+  ;
+
+var schema = new mongodb.Schema ({
+  username: {type: String, required: true},
+  password: {type: String, required: true}
+)};
+
+// other definitions on the schema
+
+module.exports = mongodb.model ('user', schema);
+```
+
+# Installing authentication strategy
+
+[Blueprint.js](https://github.com/onehilltech/blueprint) does not install 
+any authentication strategies by default. This is because Passport.js
+supports many different authentication strategies, and it is hard to know 
+what strategy you will want to use in your application. Since we are using 
+username/password authentication, we need to install the 
+[local authentication strategy](https://github.com/jaredhanson/passport-local):
+
+    npm install passport-local --save
+
+# Enabling authentication strategy in Passport.js
+
+Now, that we have installed the local authentication strategy, we need to 
+install it in Passport.js. We do this by listening for the `app.init` event
+and installing the local strategy.
+
+```javascript
+// app/listeners/app.init/initPassport.js
+
+var passport      = require ('passport')
+  , LocalStrategy = require ('passport-local').Strategy
+  , User          = require ('../../models/User)
+  ;
+
+passport.use (new LocalStrategy (
+  function (username, password, done) {
+    User.findOne ({ username: username }, function (err, user) {
+      if (err) { return done (err); }
+      if (!user) { return done (null, false); }
+      if (!user.verifyPassword (password)) { return done(null, false); }
+      return done (null, user);
+    });
+  }
+));
+```
