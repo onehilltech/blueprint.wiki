@@ -54,12 +54,7 @@ module.exports = initPassport;
 function initPassport (app) {
   var User = app.models.User;
 
-  var opts = {
-    usernameField: 'username',
-    passwordField: 'password',
-    session: true
-  };
-
+  var opts = {usernameField: 'username', passwordField: 'password', session: true};
   passport.use (new LocalStrategy (opts, authorize));
 
   function authorize (username, password, done) {
