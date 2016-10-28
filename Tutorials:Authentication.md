@@ -4,7 +4,7 @@ to handle authentications. This tutorial will show you how to enable
 [Passport.js](http://passportjs.org), authenticate users, and protect 
 different routes using username and passwords.
 
-# Define your User model
+## Define your User model
 
 Create a User model that will store the username and password for persons
 that access your application.
@@ -25,7 +25,7 @@ var schema = new mongodb.Schema ({
 module.exports = mongodb.model ('user', schema);
 ```
 
-# Installing authentication strategy
+## Installing authentication strategy
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) does not install 
 any authentication strategies by default. This is because Passport.js
@@ -36,7 +36,7 @@ username/password authentication, we need to install the
 
     npm install passport-local --save
 
-# Enabling authentication strategy in Passport.js
+## Enabling authentication strategy in Passport.js
 
 Now, that we have installed the local authentication strategy, we need to 
 install it in Passport.js. We do this by listening for the `app.init` event
@@ -109,12 +109,9 @@ LoginController.prototype.completeLogin = function () {
     res.redirect ('/users/' + req.user.id);
   }
 }
-
-
 ```
 
 ## Protecting routes on the application
-
 
 We can now protect different routes on the application by adding passport
 to different routers. Say we have the route `/dashboard` that we want to 
