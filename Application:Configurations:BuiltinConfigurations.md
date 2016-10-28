@@ -82,9 +82,13 @@ module.exports = exports = {
       // ...
     },
     passport: {  
-      // Include if using sessions in passport
+      // Include if using sessions in passport. See for more details on
+      // sessions in Passport.js:
+      //
+      //    http://passportjs.org/docs/configure
+      //
       session: {  
-        serializer: function (user, done) { /* serialize user model to id */ },
+        serializer: function (user, done) { /* convert user model to id */ },
         deserializer: function (id, done) { /* convert id to a user model */ }
       }     
     },
