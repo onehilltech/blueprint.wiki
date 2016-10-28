@@ -80,7 +80,7 @@ module.exports = {
 
     // handle the login process
     post: {
-      before: [passport.authenticate ('local')],
+      before: [passport.authenticate ('local', {failureRedirect: '/login'})],
       action: 'LoginController@completeLogin'
     }
   }
