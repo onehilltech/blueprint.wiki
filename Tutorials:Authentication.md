@@ -47,19 +47,24 @@ and installing the local strategy.
 
 var passport      = require ('passport')
   , LocalStrategy = require ('passport-local').Strategy
-  , User          = require ('../../models/User')
   ;
 
-passport.use (new LocalStrategy (
-  function (username, password, done) {
-    User.findOne ({ username: username }, function (err, user) {
-      if (err) { return done (err); }
-      if (!user) { return done (null, false); }
-      if (!user.verifyPassword (password)) { return done(null, false); }
-      return done (null, user);
-    });
-  }
-));
+module.exports = initPassport;
+
+function initPassport (app) {
+  var User = app.models.User;
+
+  passport.use (new LocalStrategy (
+    function (username, password, done) {
+      User.findOne ({ username: username }, function (err, user) {
+        if (err) { return done (err); }
+        if (!user) { return done (null, false); }
+        if (user.verifyPassword (password)) { return done (null, false); }
+        return done (null, user);
+      });
+    }
+  ));
+}
 ```
 
 ## Define your login route
