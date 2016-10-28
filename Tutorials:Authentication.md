@@ -75,8 +75,7 @@ var passport = require ('passport')
 
 module.exports = {
   '/login': {
-    use: [passport.authenticate ('local', { successRedirect: '/dashboard',                                                  failureRedirect: '/login' })
-    post: { }
+    post: {action: passport.authenticate ('local', {successRedirect: '/dashboard', failureRedirect: '/login'})}
   }
 }
 ```
