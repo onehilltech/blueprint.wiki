@@ -25,7 +25,7 @@ var schema = new mongodb.Schema ({
 module.exports = mongodb.model ('user', schema);
 ```
 
-## Installing authentication strategy
+## Install authentication strategy
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) does not install 
 any authentication strategies by default. This is because Passport.js
@@ -36,7 +36,7 @@ username/password authentication, we need to install the
 
     npm install passport-local --save
 
-## Enabling authentication strategy in Passport.js
+## Enable authentication strategy in Passport.js
 
 Now, that we have installed the local authentication strategy, we need to 
 install it in Passport.js. We do this by listening for the `app.init` event
@@ -111,7 +111,7 @@ LoginController.prototype.completeLogin = function () {
 }
 ```
 
-## Protecting routes on the application
+## Protect routes on the application
 
 We can now protect different routes on the application by adding passport
 to different routers. Say we have the route `/dashboard` that we want to 
