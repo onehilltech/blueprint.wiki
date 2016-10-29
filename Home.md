@@ -18,3 +18,5 @@
 * [[Testing|Application:Testing]]
 
 ### Tutorials
+
+* [[Session-based Authentication with Passport.js|Tutorials:Authentication]]
