@@ -126,7 +126,7 @@ LoginController.prototype.completeLogin = function () {
   return function (req, res) {
     // If this function gets called, authentication was successful.
     // `req.user` contains the authenticated user.
-    res.redirect ('/users/me');
+    res.redirect ('/dashboard');
   }
 };
 
