@@ -68,7 +68,7 @@ function initPassport (app) {
 }
 ```
 
-## Define your authentication routes
+## Define the authentication routes
 
 Now, let's define our login page route. This is the page the user will
 be redirected to if they are not logged into the system.
@@ -98,8 +98,11 @@ module.exports = {
 };
 ```
 
-The router needs to bind to `LoginController@completeLogin` method. So, let's
-create this controller and the corresponding action.
+## Define the authentication controller
+
+The router needs to bind to the `LoginController@completeLogin` and
+`LoginController@logout` actions. So, let's create this controller and 
+the corresponding actions.
 
 ```javascript
 // app/controllers/LoginController.js
@@ -115,28 +118,55 @@ function LoginController () {
 
 blueprint.controller (LoginController);
 
+/*
+ * Action responsible for completing the login process. It will redirect
+ * the user to a page about themselves. :-)
+ */ 
 LoginController.prototype.completeLogin = function () {
   return function (req, res) {
     // If this function gets called, authentication was successful.
     // `req.user` contains the authenticated user.
-    res.redirect ('/users/' + req.user.id);
+    res.redirect ('/users/me');
+  }
+};
+
+/*
+ * Action responsible for completing the logout process. It will redirect
+ * the user to the login page.
+ */ 
+LoginController.prototype.logout = function () {
+  return function (req, res) {
+    req.logout ();
+    res.redirect ('/login');
   }
 };
 ```
 
 ## Protect routes on the application
 
-We can now protect different routes on the application by adding passport
-to different routers. Say we have the route `/dashboard` that we want to 
-protect. We just add Passport.js to the route definition.
+We can now protect different routes on the application by checking if the
+user is logged in. If they are logged in, then we let them continue. Otherwise,
+we redirect them to the login page. Here is an example for protecting the 
+`/dashboard` route.
 
 ```javascript
+function isLoggedIn (req, res, next) {
+  // if user is authenticated in the session, carry on
+  if (req.isAuthenticated ())
+    return next ();
+
+  // if they aren't redirect them to the home page
+  res.redirect ('/login');
+}
+
 module.exports = {
   '/dashboard': {
-    use: [passport.authenticate ('local', {failureRedirect: '/login'})],
+    use: isLoggedIn,
     
     // rest of definition
   }
 };
 
 ```
+
+Happy Coding!
