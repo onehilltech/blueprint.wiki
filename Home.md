@@ -19,4 +19,4 @@
 
 ### Tutorials
 
-* [[Session-based Authentication with Passport.js|Tutorials:Authentication]]
+* [[Session-based authentication with Passport.js|Tutorials:Authentication]]
