@@ -68,7 +68,7 @@ function initPassport (app) {
 }
 ```
 
-## Define your login route
+## Define your authentication routes
 
 Now, let's define our login page route. This is the page the user will
 be redirected to if they are not logged into the system.
@@ -89,6 +89,11 @@ module.exports = {
       before: [passport.authenticate ('local', {failureRedirect: '/login'})],
       action: 'LoginController@completeLogin'
     }
+  },
+  
+  '/logout': {
+    // handle links to logout
+    get: {action: 'LoginController@logout'}
   }
 };
 ```
