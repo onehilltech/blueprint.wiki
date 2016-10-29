@@ -25,6 +25,55 @@ var schema = new mongodb.Schema ({
 module.exports = mongodb.model ('user', schema);
 ```
 
+## Configure server to support sessions
+
+We need to enable sessions in `server.config.js`. We also need to specify
+how to serialize/deserialize users to/from the session. Update `server.config.js`
+as follows:
+
+```javascript
+var blueprint = require ('@onehilltech/blueprint')
+  ;
+
+var User;
+
+blueprint.messaging.on ('app.init', function (app) {
+  User = app.models.User;
+});
+
+module.exports = {
+  // other configurations...
+  protocols : {
+    http : {
+      port: 5000
+    }
+  },
+
+  middleware : {
+    // other middleware
+
+    passport: {
+      session: {
+        serializer: function (user, done) {
+          return done (null, user.id);
+        },
+
+        deserializer: function (id, done) {
+          User.findById (id, done);
+        }
+      }
+    },
+
+    session: {
+      secret: 'ssshhhhh',
+      resave: false,
+      saveUninitialized: true,
+      cookie: { secure: false }  // set to true for https://
+    }
+  }
+};
+```
+
 ## Install authentication strategy
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) does not install 
