@@ -42,15 +42,10 @@ blueprint.messaging.on ('app.init', function (app) {
 });
 
 module.exports = {
-  // other configurations...
-  protocols : {
-    http : {
-      port: 5000
-    }
-  },
+  // ...
 
   middleware : {
-    // other middleware
+    // ...
 
     passport: {
       session: {
