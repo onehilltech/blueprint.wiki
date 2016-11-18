@@ -116,7 +116,8 @@ module.exports = exports = {
   // path.
 
   statics: [
-    '../public_html'
+    '../public_html',
+    '/path/to/static/files'
   ]
 };
 ```
