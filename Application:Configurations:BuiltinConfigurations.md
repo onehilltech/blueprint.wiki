@@ -103,6 +103,20 @@ module.exports = exports = {
     session: {
       // see options for express-session
     }
-  }
+  },
+ 
+  // Optional: Add custom middleware to the application. Each entry in
+  // the array is a Express middleware function.   
+  custom: [
+
+  ],
+
+  // Optional: Add static routes to the application. Each entry in the 
+  // array is either an absolute path or a path relative to the app/ 
+  // path.
+
+  statics: [
+    '../public_html'
+  ]
 };
 ```
