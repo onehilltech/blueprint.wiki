@@ -37,6 +37,10 @@ to/from the session. Update `server.config.js` as follows:
 var blueprint = require ('@onehilltech/blueprint')
   ;
 
+// We are going to resolve the User model after the application has
+// be initialized. So, let's register for the `app.init` event and 
+// get the User model from the application parameter.
+
 var User;
 
 blueprint.messaging.on ('app.init', function (app) {
