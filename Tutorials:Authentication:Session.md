@@ -28,9 +28,10 @@ module.exports = mongodb.model ('user', schema, 'blueprint_users');
 
 ## Configure server to support sessions
 
-We need to enable sessions in `server.config.js`. We also need to specify
-how to serialize/deserialize users to/from the session. Update `server.config.js`
-as follows:
+Next, we need to enable sessions in `server.config.js`. This is because local
+login in Passport.js uses sessions to serialize/deserialize the user id to/from
+the current session. We therefore need to specify how to serialize/deserialize users 
+to/from the session. Update `server.config.js` as follows:
 
 ```javascript
 var blueprint = require ('@onehilltech/blueprint')
@@ -50,6 +51,9 @@ module.exports = {
 
     passport: {
       session: {
+        // We just need to serialize the user id to the session since we
+        // will use the id to deserialize the user from the database.
+
         serializer: function (user, done) {
           return done (null, user.id);
         },
