@@ -203,6 +203,8 @@ we redirect them to the login page. Here is an example for protecting the
 `/dashboard` route.
 
 ```javascript
+// app/routers/DashboardRouter.js
+
 function isLoggedIn (req, res, next) {
   // if user is authenticated in the session, carry on
   if (req.isAuthenticated ())
