@@ -23,7 +23,7 @@ var schema = new mongodb.Schema ({
 
 // other definitions on the schema
 
-module.exports = mongodb.model ('user', schema);
+module.exports = mongodb.model ('user', schema, 'blueprint_users');
 ```
 
 ## Configure server to support sessions
