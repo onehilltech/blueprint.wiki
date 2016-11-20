@@ -7,7 +7,8 @@ different routes using username and passwords.
 ## Define your User model
 
 First, we are going to create a User model to store the username and
-password for the different users that access the application.
+password for the different users that access the application. The user
+models will be stored in MongoDB.
 
 ```javascript
 // app/models/User.js
