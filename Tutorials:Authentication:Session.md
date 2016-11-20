@@ -6,8 +6,8 @@ different routes using username and passwords.
 
 ## Define your User model
 
-Create a User model that will store the username and password for persons
-that access your application.
+First, we are going to create a User model to store the username and
+password for the different users that access the application.
 
 ```javascript
 // app/models/User.js
