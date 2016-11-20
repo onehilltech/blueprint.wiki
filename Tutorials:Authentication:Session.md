@@ -84,7 +84,7 @@ module.exports = {
 any authentication strategies by default. This is because Passport.js
 supports many different authentication strategies, and it is hard to know 
 what strategy you will want to use in your application. Since we are using 
-username/password authentication, we need to install the 
+authenticating the username/password via our database, we need to install the 
 [local authentication strategy](https://github.com/jaredhanson/passport-local):
 
     npm install passport-local --save
