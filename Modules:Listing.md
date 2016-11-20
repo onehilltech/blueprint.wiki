@@ -4,11 +4,11 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 ## Authentication
 
-* [gatekeeper](https://github.com/onehilltech/gatekeeper) - Token-based authentication
+* [Gatekeeper](https://github.com/onehilltech/gatekeeper) - Token-based authentication
 
 ## Data Models
 
-* [blueprint-mongodb](https://github.com/onehilltech/blueprint-mongodb) - MongoDB support via Mongoose
+* [MongoDB](https://github.com/onehilltech/blueprint-mongodb) - MongoDB support via Mongoose
 
 ## Documentation
 
@@ -16,4 +16,4 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 ## Messaging
 
-* [blueprint-cloud-messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
+* [Cloud Messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
