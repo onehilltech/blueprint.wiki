@@ -42,8 +42,8 @@ take a single parameter. The parameter has the following properties:
 
 | Name    | Required    | Description |
 |---------|-------------|----------------------|
-| path    | Yes         | Path of the router   |
-| options | No          | Options defined in the router reaction  |
+| path    | Yes         | Path on the router performing the binding   |
+| options | No          | Options defined in the router reaction      |
 
 ## Binding Methods on a Controller
 
