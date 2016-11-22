@@ -1,8 +1,7 @@
 ## Developer Guide
 
-### Tutorials
-* [[Getting Started|Tutorials:GettingStarted]]
-* [[Session-based authentication with Passport.js|Tutorials:Authentication:Session]]
+### Getting Started
+* [[My first Blueprint application|Tutorials:GettingStarted:StartHere]]
 
 ### Application Framework
 
@@ -20,3 +19,7 @@
 * [[Modules|Application:Modules]]
   * [[Module Listing|Modules:Listing]]
 * [[Testing|Application:Testing]]
+
+### Tutorials
+
+* [[Session-based authentication with Passport.js|Tutorials:Authentication:Session]]
