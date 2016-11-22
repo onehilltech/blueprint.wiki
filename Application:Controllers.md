@@ -43,7 +43,7 @@ take a single parameter. The parameter has the following properties:
 | Name    | Required    | Description          |
 |---------|-------------|----------------------|
 | path    | Yes         | Path on the router performing the binding   |
-| options | No          | Options defined in the router reaction      |
+| options | No          | [Options defined in the router reaction](https://github.com/onehilltech/blueprint/wiki/Application:Routers#passing-options-to-controller-methods)      |
 
 ## Binding Methods on a Controller
 
