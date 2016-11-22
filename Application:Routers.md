@@ -63,6 +63,29 @@ then use the fully qualified name of the controller based on its subdirectory
 nesting. For example, `echoInput` in `app/controllers/a/b/c/HelloWorldController` 
 is referenced as `a.b.c.HelloWorldController@echoInput` in the router definition.
 
+### Passing Options to Controller Methods
+
+It is possible to pass options to the controller methods defined in a reaction.
+This is done by adding the `options` property to the reaction definition. Using
+the example above, we can pass a `debug` option to the `HelloWorldController@echoInput`
+reaction:
+
+```javascript
+var cors = require ('cors')
+  , passport = require ('password')
+  ;
+
+module.exports = exports = {
+  '/helloworld': {
+    post: { action: 'HelloWorldController@echoInput', options: {debug: true} },  
+    
+    '/inner': {
+      get: { /* reaction goes here */ }
+    }
+  }
+};
+```
+
 ### Explicit Handling of Parameters
 
 Parameters are dynamic portions of a route that begin with `:`. If a parameter
