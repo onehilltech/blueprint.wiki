@@ -37,6 +37,14 @@ blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 module.exports = HelloWorldController;
 ```
 
+This controller has one binding method named `getHomePage`. The binding methods
+take a single parameter. The parameter has the following properties:
+
+| Name    | Required    | Description |
+|---------|-------------|----------------------|
+| path    | Yes         | Path of the router   |
+| options | No          | Options defined in the router reaction  |
+
 ## Binding Methods on a Controller
 
 Binding methods on a controller are methods designated for binding to 
