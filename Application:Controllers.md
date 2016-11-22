@@ -25,7 +25,7 @@ HelloWorldController () {
   blueprint.BaseController.call (this);
 }
 
-HelloWorldController.prototype.getHomePage = function () {
+HelloWorldController.prototype.getHomePage = function (args) {
   // return handler definition
 }
 
@@ -34,7 +34,7 @@ HelloWorldController.prototype.getHomePage = function () {
 
 blueprint.controller (HelloWorldController /*, blueprint.BaseController*/);
 
-module.exports = exports = HelloWorldController;
+module.exports = HelloWorldController;
 ```
 
 ## Binding Methods on a Controller
@@ -53,7 +53,7 @@ or an array of Express.js
 [middleware functions](https://expressjs.com/en/guide/writing-middleware.html). 
 
 ```javascript
-HelloWorldController.prototype.getHomePage = function () {
+HelloWorldController.prototype.getHomePage = function (args) {
   return function (req, res) {
     // add implementation here
   };
@@ -83,7 +83,7 @@ simplifies the validation and sanitization process.
 Here is a binding method to echo the age and name in the input.
 
 ```javascript
-HelloWorldController.prototype.echoInput = function () {
+HelloWorldController.prototype.echoInput = function (args) {
   /**
    * The callback function returns either null to signify no error,
    * or an object (e.g., an Error object or regular object object) to
