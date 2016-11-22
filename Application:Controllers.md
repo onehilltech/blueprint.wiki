@@ -40,7 +40,7 @@ module.exports = HelloWorldController;
 This controller has one binding method named `getHomePage`. The binding methods
 take a single parameter. The parameter has the following properties:
 
-| Name    | Required    | Description |
+| Name    | Required    | Description          |
 |---------|-------------|----------------------|
 | path    | Yes         | Path on the router performing the binding   |
 | options | No          | Options defined in the router reaction      |
