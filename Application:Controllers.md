@@ -146,4 +146,32 @@ age input values. Next, we sanitize the age. Last, we render the
 also illustrates that validation and sanitization are optional, but
 the execute property is required.
 
+## Single-action Controller
+
+A single-action controller is a one that defines a single binding method.
+The binding method of a single-action controller is inferred, and therefore
+must be well-defined. In Blueprint, the method is named `__invoke`. Here is
+the `HelloWorldController` above written as a single-action controller.
+
+```javascript
+HelloWorldController.prototype.__invoke = function (args) {
+  return function (req, res) {
+    // add implementation here
+  };
+}
+```
+
+Single-action controllers are bound at the router by not including a
+method when defining the binding reaction. For example:
+
+```javascript
+module.exports = {
+  // ...
+  
+  '/helloworld': {
+    get: { action: 'HelloWorldController' }
+  }
+};
+```
+
 Happy Coding!
