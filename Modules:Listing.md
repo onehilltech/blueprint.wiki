@@ -6,6 +6,11 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 * [Gatekeeper](https://github.com/onehilltech/gatekeeper) - Token-based authentication
 
+## Communication/Messaging
+
+* [Cloud Messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
+* [Socket.IO](https://github.com/onehilltech/blueprint-socket.io) - Socket.IO support
+
 ## Data Models
 
 * [MongoDB](https://github.com/onehilltech/blueprint-mongodb) - MongoDB support via Mongoose
@@ -13,8 +18,3 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 ## Documentation
 
 * [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - generate and view Swagger specification from application
-
-## Communication/Messaging
-
-* [Cloud Messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
-* [Socket.IO](https://github.com/onehilltech/blueprint-socket.io) - Socket.IO support
