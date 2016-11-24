@@ -14,6 +14,7 @@ have listed, [contact us](mailto:contact@onehilltech.com) to have your module li
 
 * [Swagger UI](https://github.com/onehilltech/blueprint-swagger) - generate and view Swagger specification from application
 
-## Messaging
+## Communication/Messaging
 
 * [Cloud Messaging](https://github.com/onehilltech/blueprint-cloud-messaging) - Google Cloud Messaging/Firebase messaging support
+* [Socket.IO](https://github.com/onehilltech/blueprint-socket.io) - Socket.IO support
