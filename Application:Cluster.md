@@ -10,7 +10,7 @@ Not applicable
 
 ## Usage
 
-Turn cluster support via `app.config.js` file.
+Turn on cluster support via `app.config.js` file.
 
 ```javascript
 // app.config.js
