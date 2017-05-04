@@ -6,7 +6,7 @@ allows a Blueprint.js application to utilize all cores on a multi-core system.
 
 ## Location
 
-N/A
+Not applicable
 
 ## Usage
 
