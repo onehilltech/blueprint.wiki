@@ -14,7 +14,7 @@
 
 ### Advanced Topics
 
-* [[Cluster (Multi-core Systems)|Application:Cluster]]
+* [[Cluster (Multi-core systems)|Application:Cluster]]
 * [[Resources|Application:Resources]]
 * [[Messaging Framework|Application:Messaging]]
 * [[Modules|Application:Modules]]
