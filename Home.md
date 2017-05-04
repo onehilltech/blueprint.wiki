@@ -14,6 +14,7 @@
 
 ### Advanced Topics
 
+* [[Cluster|Application:Cluster]]
 * [[Resources|Application:Resources]]
 * [[Messaging Framework|Application:Messaging]]
 * [[Modules|Application:Modules]]
