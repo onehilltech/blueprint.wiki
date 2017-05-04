@@ -20,7 +20,7 @@ module.exports = {
 }
 ```
 
-This will turn on cluster support. The Blueprint.js application will fork `N` clusters
+This will turn on cluster support. The Blueprint.js application will fork `N` processes
 where `N` is the number of CPUs on the host system.
 
 If you want to control the number of forked processes in the cluster, then set `cluster`
