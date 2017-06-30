@@ -26,10 +26,6 @@ var blueprint = require ('@onehilltech/blueprint')
 var appPath = /* location of Blueprint.js app */ ;
  
 describe ('MessageRouter', function () {
-  before (function (done) {
-    blueprint.testing.createApplicationAndStart (appPath, done)
-  });
-
   describe ('/messages', function () {
     context ('GET', function () {
       it ('should get all messages in the database', function (done) {
