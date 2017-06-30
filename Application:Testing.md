@@ -19,7 +19,6 @@ Below is an example test using [mocha](https://mochajs.org/),
 // MessageRouterTest.js
 
 var blueprint = require ('@onehilltech/blueprint')
-  , request   = require ('supertest')
   , expect    = require ('chai').expect
   ;
 
