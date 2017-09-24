@@ -32,3 +32,5 @@ directory `helloworld` and start the application server:
 
     cd helloworld
     node ./app
+
+> To stop the server at any time, type Ctrl-C in your terminal.
