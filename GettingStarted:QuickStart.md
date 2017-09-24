@@ -116,7 +116,7 @@ method to the file:
 ```javascript
 HelloWorldController.prototype.deleteNames = function () {
   return function (req, res) {
-
+    res.status (200).send ('all clear!')
   };
 };
 ```
@@ -126,7 +126,11 @@ Each controller method is expected to return either an
 function, or an [Blueprint VaSE object](https://github.com/onehilltech/blueprint/wiki/Application%3AControllers#validate-sanitize-and-execute-vase-approach) that allows you to validate, sanitize,
 and execute the request.
 
-Now, restart your application server, and the previous error will not appear.
+Now, restart your application server, and the previous error will not appear. Open
+your browser and go to http://localhost:5000/helloworld/clear. Your browser will
+display the following text:
+
+    all clear!
 
 ## Implement the UI
 
