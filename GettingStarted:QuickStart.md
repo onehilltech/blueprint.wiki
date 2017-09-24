@@ -16,6 +16,18 @@ You can install Blueprint with a single command using `npm`. Type this command i
 
 ## Create a New Application
 
-Once you've installed Blueprint CLI via npm, you will have access to a blueprint command in your terminal. You can use the `blueprint new` command to create a new application.
+Once you've installed Blueprint CLI via npm, you will have access to a blueprint command 
+in your terminal. You can use the `blueprint new` command to create a new application.
 
     blueprint new helloworld
+
+This one command will create a new directory called `helloworld` and set up a new Blueprint 
+application inside of it. Out of the box, your application will include:
+
+* A fully functional [Express.js](http://expressjs.com/) server application.
+
+Now, let's make sure everything is working properly. Change into the application 
+directory `helloworld` and start the application server:
+
+    cd helloworld
+    node ./app
