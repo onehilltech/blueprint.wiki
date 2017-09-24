@@ -200,7 +200,7 @@ HelloWorldController.prototype.deleteNames = function () {
 
 Restart the application server, and go to http://localhost:5000/helloworld/clear.
 It will redirect to http://localhost:5000/helloworld. You can also enter names, but
-you will notice the current UI does not show our history.
+you will notice the current UI does not show our input history.
 
 ## Implement the UI
 
