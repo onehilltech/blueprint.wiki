@@ -124,7 +124,9 @@ HelloWorldController.prototype.deleteNames = function () {
 Each controller method is expected to return either an 
 [Express.js router function](http://expressjs.com/en/starter/basic-routing.html)
 function, or an [Blueprint VaSE object](https://github.com/onehilltech/blueprint/wiki/Application%3AControllers#validate-sanitize-and-execute-vase-approach) that allows you to validate, sanitize,
-and execute the request.
+and execute the request. The `req` parameter is the 
+[request object](http://expressjs.com/en/4x/api.html#req), and
+the `res` parameter is the [response object](http://expressjs.com/en/4x/api.html#res).
 
 Now, restart your application server, and the previous error will not appear. Open
 your browser and go to http://localhost:5000/helloworld/clear. Your browser will
