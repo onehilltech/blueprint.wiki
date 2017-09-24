@@ -89,6 +89,20 @@ module.exports = exports = {
 };
 ```
 
+Now, let's restart the application server.
+
+    Crtl+C
+    node ./app
+
+This time, the application server should not start. It will generate the following
+error message:
+
+    Error: controller HelloWorldController does not define method deleteNames
+
+The error occurs because the new route we added expects the `HelloWorldController`
+to implement a method named `deleteNames`. Now, let's update the `HelloWorldController`
+with the missing action so we can run the application server.
+
 ## Define the Controller Action
 
 ## Implement the UI
