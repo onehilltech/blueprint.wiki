@@ -34,3 +34,14 @@ directory `helloworld` and start the application server:
     node ./app
 
 > To stop the server at any time, type Ctrl-C in your terminal.
+
+Open you Web browser, and go to http://localhost:5000. You should see the following
+text in your browser:
+
+    Cannot GET /
+
+You are getting this error because the default index route `/` is not defined. Now,
+go to the url http://localhost:5000/helloworld. Now, your browser should show a page
+with a single HTML input.
+
+Congratulations! You just created and booted your first Blueprint app.
