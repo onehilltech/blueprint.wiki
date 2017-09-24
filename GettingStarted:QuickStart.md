@@ -105,5 +105,25 @@ with the missing action so we can run the application server.
 
 ## Define the Controller Action
 
+The new route we created `/helloworld/clear` needs a controller action to 
+function. Per our definition, the router is looking for `deleteNames` on the
+`HelloWorldController`.
+
+Open `app/controllers/HelloWorldController.js`, and add the following empty
+method to the file:
+
+```javascript
+HelloWorldController.prototype.deleteNames = function () {
+  return function (req, res) {
+
+  };
+};
+```
+
+Each controller method is expected to return either an 
+[Express.js router function](http://expressjs.com/en/starter/basic-routing.html)
+function, or an [Blueprint VaSE object](https://github.com/onehilltech/blueprint/wiki/Application%3AControllers#validate-sanitize-and-execute-vase-approach) that allows you to validate, sanitize,
+and execute the request.
+
 ## Implement the UI
 
