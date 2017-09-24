@@ -74,6 +74,21 @@ Add the following text to the `/helloworld` route:
 The code above is defining the new route `/helloworld/clear` that supports the 
 `GET` HTTP method (i.e., the kind of HTTP request that URL in your browser makes).
 
+Your `MainRouter.js` file should look like the following:
+
+```javascript
+module.exports = exports = {
+  '/helloworld' : {
+    get  : { view   : 'helloworld.pug' },
+    post : { action : 'HelloWorldController@echoName'},
+
+    '/clear': {
+      get: { action: 'HelloWorldController@deleteNames'}
+    }
+  }
+};
+```
+
 ## Define the Controller Action
 
 ## Implement the UI
