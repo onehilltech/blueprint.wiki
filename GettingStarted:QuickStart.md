@@ -45,3 +45,36 @@ go to the url http://localhost:5000/helloworld. Now, your browser should show a 
 with a single HTML input.
 
 Congratulations! You just created and booted your first Blueprint app.
+
+## Define a Route
+
+Let's update the application to show a complete list of the names entered
+into the form, and allow you to clear the list of names. 
+
+To do that, we first need to create several routes. For now, let's assume
+route are different pages that you can view in the application. 
+
+The routes for the application are located in `app/routes`. The current 
+application should have a router file named `MainRouter.js`. Let's open
+`MainRouter.js` and make some updates.
+
+The current routes in this file allow you to input a name, and display it. 
+This means we already have a route for adding a new name to the application.
+We just need to save it for future use. We, however, do not have a way to 
+clear previously entered names.
+
+Add the following text to the `/helloworld` route:
+
+```javascript
+'/clear': {
+  get: { action: 'HelloWorldController@deleteNames'}
+}
+```
+
+The code above is defining the new route `/helloworld/clear` that supports the 
+`GET` HTTP method (i.e., the kind of HTTP request that URL in your browser makes).
+
+## Define the Controller Action
+
+## Implement the UI
+
