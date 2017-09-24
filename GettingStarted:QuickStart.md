@@ -134,5 +134,70 @@ display the following text:
 
     all clear!
 
+Unfortunately, this not the behavior we want for this controller method. The
+clear method needs to clear the list of name previously entered. But, we have
+not updated the controller to accumulate names. 
+
+First, we need to accumulate all the names entered. Add this line before
+the constructor function:
+
+    let names = [];
+
+This array will be used to accumulate entered names. For each name entered, 
+we are going to push the name onto the end of the `names` array.
+
+Now, update the `echoName` method to push the entered name onto the `names` 
+array.
+
+```javascript
+HelloWorldController.prototype.echoName = function () {
+  return function (req, res) {
+    // add the name to the end of the array.
+    names.push (req.body.name);
+
+    return res.render ('helloworld.pug', {name: req.body.name});
+  };
+};
+```
+
+Remember, `echoName` is called by a `POST` HTTP request, and name of the
+input with the entered name is `name`. We can therefore access the entered
+name via `req.body.name`.
+
+Let's update the `deleteNames` method. This method needs to clear the list 
+of names.
+
+```javascript
+HelloWorldController.prototype.deleteNames = function () {
+  return function (req, res) {
+    // reset the array of names
+    names = [];
+    
+    res.status (200).send ('all clear!')
+  };
+};
+```
+
+The route `http://localhost:5000/helloworld/clear` will now clear the names, but
+the page shows `all clear`. There is no way for us to enter new names on the 
+page since that is at http://localhost:5000/helloworld. 
+
+So, instead of returning a text response from the server for 
+http://localhost:5000/helloworld/clear, we should redirect the browser to 
+http://localhost:5000/helloworld. Let's update the code to perform this redirection.
+
+
+```javascript
+HelloWorldController.prototype.deleteNames = function () {
+  return function (req, res) {
+    // reset the array of names
+    names = [];
+    
+    // redirect to /helloworld so we can enter more names
+    res.redirect ('/helloword');
+  };
+};
+```
+
 ## Implement the UI
 
