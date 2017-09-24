@@ -25,6 +25,7 @@ This one command will create a new directory called `helloworld` and set up a ne
 application inside of it. Out of the box, your application will include:
 
 * A fully functional [Express.js](http://expressjs.com/) server application.
+* The Blueprint [MongoDB module](https://github.com/onehilltech/blueprint-mongodb) for integrating with MongoDB.
 
 Now, let's make sure everything is working properly. Change into the application 
 directory `helloworld` and start the application server:
