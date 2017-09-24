@@ -186,7 +186,6 @@ So, instead of returning a text response from the server for
 http://localhost:5000/helloworld/clear, we should redirect the browser to 
 http://localhost:5000/helloworld. Let's update the code to perform this redirection.
 
-
 ```javascript
 HelloWorldController.prototype.deleteNames = function () {
   return function (req, res) {
@@ -198,6 +197,10 @@ HelloWorldController.prototype.deleteNames = function () {
   };
 };
 ```
+
+Restart the application server, and go to http://localhost:5000/helloworld/clear.
+It will redirect to http://localhost:5000/helloworld. You can also enter names, but
+you will notice the current UI does not show our history.
 
 ## Implement the UI
 
