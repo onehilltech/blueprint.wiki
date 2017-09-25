@@ -207,3 +207,14 @@ you will notice the current UI does not show our input history.
 
 ## Implement the UI
 
+We want to show our input history, which we are tracking using the `names` variable
+in `HelloWorldController`. The current UI for `/helloworld` is located in `app/views/helloworld.pug`.
+
+The application server is using the [Pug](https://pugjs.org) template engine. You,
+however, are not limited to only using Pug. Blueprint.js uses [Consolidate.js](https://github.com/tj/consolidate.js/), which supports many template engines, such
+as Handlebars and EJS.
+
+> See [[Application|Views]] for more information on using different template engines
+> with Blueprint.js
+   
+
