@@ -214,7 +214,7 @@ The application server is using the [Pug](https://pugjs.org) template engine. Yo
 however, are not limited to only using Pug. Blueprint.js uses [Consolidate.js](https://github.com/tj/consolidate.js/), which supports many template engines, such
 as Handlebars and EJS.
 
-> See [[Application|Views]] for more information on using different template engines
+> See [[Application:Views]] for more information on using different template engines
 > with Blueprint.js
    
 
