@@ -241,6 +241,9 @@ code to the end of the file. Be sure to keep the indentation.
 ```pug
             h3 History
 
+            p
+                a(href="/helloworld/clear") Clear history
+
             if names
                 ul
                     each item in names
@@ -248,3 +251,13 @@ code to the end of the file. Be sure to keep the indentation.
 ```
 
 Now, the names will show up in the history list when you submit it.
+
+## Finishing Touches
+
+Up to this point, we have updated the application to show the history of 
+submitted names. The application works as expected until we manually 
+return to `/helloworld`. On first viewing, the history is blank. It is
+not until we submit our first name do we see our history, including the
+names we entered in the past.
+
+## Running Production Application
