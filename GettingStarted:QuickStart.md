@@ -260,4 +260,30 @@ return to `/helloworld`. On first viewing, the history is blank. It is
 not until we submit our first name do we see our history, including the
 names we entered in the past.
 
+We experience this behavior because `GET /helloword` (see `MainRouter.js`)
+returns a template view. It does not render the template with the `names`
+variable.
+
+Update the `GET` method for `/helloworld` with the following code:
+
+    get  : { action : 'HelloWorldController@index' }
+
+Then, update `HelloWorldController` with the following code:
+
+```javascript
+HelloWorldController.prototype.index = function () {
+  return function (req, res) {
+    return res.render ('helloworld.pug', {names: names});
+  };
+};
+```
+
+Now, when we return to http://localhost:5000/helloworld, the history
+will show.
+
 ## Running Production Application
+
+The application is currently running in development mode. To run the application
+in production, just set the Node.js environment:
+
+    NODE_ENV=production node ./app
