@@ -246,3 +246,5 @@ code to the end of the file. Be sure to keep the indentation.
                     each item in names
                         li= item
 ```
+
+Now, the names will show up in the history list when you submit it.
