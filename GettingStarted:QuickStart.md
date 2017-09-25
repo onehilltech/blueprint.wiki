@@ -221,7 +221,7 @@ as Handlebars and EJS.
 > with Blueprint.js.
 
 First, we need to pass the `names` to the template so we can generate a list of 
-names. Update the `echoNames` method on `HelloWorldController` with the following
+names. Update the `echoName` method on `HelloWorldController` with the following
 code:
 
 ```javascript
@@ -235,3 +235,14 @@ HelloWorldController.prototype.echoName = function () {
 };
 ```
 
+Next, we need to update `helloworld.pug` to display the list of names. Add the following
+code to the end of the file. Be sure to keep the indentation.
+
+```pug
+            h3 History
+
+            if names
+                ul
+                    each item in names
+                        li= item
+```
