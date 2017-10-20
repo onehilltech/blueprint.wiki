@@ -193,7 +193,7 @@ HelloWorldController.prototype.deleteNames = function () {
     names = [];
     
     // redirect to /helloworld so we can enter more names
-    res.redirect ('/helloword');
+    res.redirect ('/helloworld');
   };
 };
 ```
