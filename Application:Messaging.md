@@ -39,7 +39,24 @@ messaging.emit ('example-event', arg1, args);
 
 ## Defining listeners to receive events
 
+Listeners are functions that receive events published by messengers. In most cases, a
+listener will only register to receive one type of event. There are two kinds of listeners
+in Blueprint.
 
+1. System-level listeners
+2. Application-level listeners
+
+### System-level listeners
+
+System-level listeners are listeners that reside outside of any of the application-level
+components, such as routers, controllers, etc. System-level listeners are located in 
+`app/listeners`.
+
+To create a system-level listeners, create a directory in `app/listeners` that has the 
+same name as the event of interest. For example, `app/listeners/app.init` is contain listeners
+that subscribe to the `app.init` event.
+
+### Application-level listeners
 
 ## Pre-defined Events
 
