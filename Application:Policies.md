@@ -49,3 +49,25 @@ module.exports = function (req, callback) {
   callback (null, req.ip === '50.18.212.157', 'We do not accept requests from this ip address.'); 
 };
 ```
+
+## Passing Parameters to Policies
+
+In the example above, the policy is hard-code to a specific ip address. This, however, 
+is not practical because it means that we cannot use the policy for other ip address.
+We therefore need a way to pass the ip address to the policy so the policy is portable.
+
+To pass parameters to a policy, just add the parameters before the `req` parameter
+in the policy function definition. Here is our example from above with a configurable
+ip address:
+
+```javascript
+// app/policies/ip.js
+
+/**
+ * This policy checks the ip address of the client making the request. We
+ * only want to accept request from certain ip addresses.
+ */
+module.exports = function (ip, req, callback) {
+  callback (null, req.ip === ip, 'We do not accept requests from this ip address.'); 
+};
+```
