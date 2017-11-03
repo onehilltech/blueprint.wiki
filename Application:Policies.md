@@ -110,4 +110,18 @@ module.exports = {
 
 ## Composing Policies from Other Policies
 
+There are scenarios where you many need to define a policy from a set of policies. For 
+example, requiring all policies to pass before authorizing access, or requiring some 
+of the policies to pass before authorizing access.
+
+Blueprint provides several composition functions to support policy composition:
+
+* `Policy.all`
+* `Policy.allSync`
+* `Policy.some`
+* `Policy.someSync`
+
+Each composition from takes an array of policies. Each item in the policy list
+can be the name of the policy, or a policy `function(req, callback)`.
+
 ## Policies for Resources
