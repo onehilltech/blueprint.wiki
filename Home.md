@@ -2,8 +2,6 @@
 
 ### Getting Started
 * [[Quick Start|GettingStarted:QuickStart]]
-* [[Installing Blueprint|GettingStarted:InstallingBlueprint]]
-* [[Core Concepts|GettingStarted:CoreConcepts]]
 
 ### Application Framework
 
