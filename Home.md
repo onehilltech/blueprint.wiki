@@ -9,6 +9,7 @@
 * [[Models|Application:Models]]
 * [[Views|Application:Views]]
 * [[Controllers|Application:Controllers]]
+* [[Policies|Application:Policies]]
 * [[Routers|Application:Routers]]
 * [[Configurations|Application:Configurations]]
   * [[Built-in Configurations|Application:Configurations:BuiltinConfigurations]]
@@ -20,7 +21,6 @@
 * [[Messaging Framework|Application:Messaging]]
 * [[Modules|Application:Modules]]
   * [[Module Directory|Modules:Listing]]
-* [[Policies|Application:Policies]]
 * [[Testing|Application:Testing]]
 
 ### Tutorials
