@@ -53,8 +53,25 @@ components, such as routers, controllers, etc. System-level listeners are locate
 `app/listeners`.
 
 To create a system-level listeners, create a directory in `app/listeners` that has the 
-same name as the event of interest. For example, `app/listeners/app.init` is contain listeners
-that subscribe to the `app.init` event.
+same name as the event of interest. For example, `app/listeners/app.init` will contain 
+listeners that subscribe to the `app.init` event.
+
+Next, create a file that will contain the listener, and export from the file a single
+function. This function will correspond to the entry point for the listener. The
+number of parameters the function is expected to have maps to the number of arguments,
+in addition to the event name, passed to the `emit()` function.
+
+```javascript
+// app/listeners/app.init/console.js
+
+module.exports = (app) => {
+  console.log (`application is initialized: ${app.appPath}`);
+}
+```
+
+Inside the function, just implement what should happen when the listener receives
+an event. In our example above, we are going to print that the application is
+initialized.
 
 ### Application-level listeners
 
