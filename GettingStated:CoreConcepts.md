@@ -4,11 +4,15 @@ A Blueprint application is composed of the following main components:
 
 ## Router
 
-The router represents the public facing interface for your application.
+The router represents the public facing interface for your application. The router
+defines paths, which are exposed as URLs to the client. The paths are then mapped
+to actions on a controller.
 
 ## Controller
 
-The controller represents the application logic executed for a given request.
+The controller represents the application-logic executed for a given request. The
+controller has actions that are bound with paths. The controller has no knowledge
+of what path is a bound to, and it does not need this knowledge.
 
 ## Models
 
