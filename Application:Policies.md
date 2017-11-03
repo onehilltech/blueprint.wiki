@@ -125,3 +125,30 @@ Each composition from takes an array of policies. Each item in the policy list
 can be the name of the policy, or a policy `function(req, callback)`.
 
 ## Policies for Resources
+
+It is possible to defined policies for resources. Defining these policies, however,
+is a special case. There are two ways to define policies for a resource:
+
+1. Automatic loading
+2. Manual loading
+
+### Automatically loading resource policies
+
+Automatic loading of resource policies occurs when a policy for a particular
+action on a resource is found the `app/policies` directory. 
+
+Say for example, we have a resource named `message`. You can automatically 
+load resource for each of the allowed actions by creating a directory named
+`app/policies/message`. Then, add a policy file that has the same name as the
+resource action you are authorizing. For example, let's assume that the message
+resource allows `[create,delete,getOne,getAll]`. We would then have the following
+directory structure:
+
+```
+app/policies/message/create.js
+app/policies/message/delete.js
+app/policies/message/getOne.js
+app/policies/message/getAll.js
+```
+
+### Manually loading resource policies
