@@ -151,4 +151,10 @@ app/policies/message/getOne.js
 app/policies/message/getAll.js
 ```
 
+Each file will export a policy function that is executed each time a request for
+the corresponding action enter the application.
+
+The advantage of this approach is that an application can rewrite policies
+for resources defined in Blueprint modules.
+
 ### Manually loading resource policies
