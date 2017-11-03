@@ -9,8 +9,24 @@ All policies are located in `app/policies` directory.
 
 ## Defining a Policy
 
-Policies are a single `function(req, callback)` exported from the policy file. The
-implementation of the exported function is designed to authorize the request. For
+Policies are a single `function(req, callback)` exported from the policy file. 
+
+```javascript
+// app/policies/ip.js
+
+/**
+ * This policy checks the ip address of the client making the request. We
+ * only want to accept request from certain ip addresses.
+ */
+module.exports = function (req, callback) {
+
+};
+```
+
+The implementation of the exported function is designed to authorize the request. For
 example, an `Bearer` policy would authorize the token in the `Authorization` http
 header. Likewise, a policy may check that the person making a request is an adminstrator
 of the resource. 
+
+In the example above, the policy will only permit request from certain ip addresses.
+
