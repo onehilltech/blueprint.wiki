@@ -1,0 +1,1 @@
+![Blueprint Core Concepts](assets/images/blueprint-core-concepts.png)
