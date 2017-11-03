@@ -72,7 +72,7 @@ module.exports = function (ip, req, callback) {
 };
 ```
 
-### Including Policies in Your Application
+## Including Policies in Your Application
 
 Policies are included in an application by adding them to the router. The reason
 we add policies to the router is that a controller action may be exposed via different
