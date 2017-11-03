@@ -71,3 +71,39 @@ module.exports = function (ip, req, callback) {
   callback (null, req.ip === ip, 'We do not accept requests from this ip address.'); 
 };
 ```
+
+### Including Policies in Your Application
+
+Policies are included in an application by adding them to the router. The reason
+we add policies to the router is that a controller action may be exposed via different
+routes, and the routes may require different policies to access it. Placing the policies
+on a controller would limit our ability to port controllers across different context and
+application domains.
+
+To add the policy to a route, just use the `policy` property.
+
+```javascript
+module.exports = {
+  '/messages': {
+    get: { action: 'MessageController@getMessages', policy: 'ip'}
+  }
+};
+```
+
+As you see in the example, we are using the `ip` policy to authorize access to the
+`MessageController@getMessages`. If you recall, however, we need to pass an ip address
+to the `ip` policy. Attaching the policy to the route this way works if the policy does
+not require any parameters. Since the `ip` policy does require parameters, then we need
+to reference it differently.
+
+```javascript
+const blueprint = require ('@onehilltech/blueprint')
+  , Policy      = blueprint.Policy
+  ;
+
+module.exports = {
+  '/messages': {
+    get: { action: 'MessageController@getMessages', policy: Policy.check ('ip', '50.18.212.157')}
+  }
+};
+```
