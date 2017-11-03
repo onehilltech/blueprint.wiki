@@ -161,3 +161,5 @@ that an application can rewrite policies for resources defined in
 >
 
 ### Manually loading resource policies
+
+Coming Soon!
