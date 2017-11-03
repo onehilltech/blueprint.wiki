@@ -108,7 +108,7 @@ module.exports = {
 };
 ```
 
-### Specifying an policy as optional
+### Making a policy optional
 
 If a policy is not found, then the framework will display an error. There are scenarios, however,
 when you may want a policy to be optional. For example, a blueprint module may allow a user to 
