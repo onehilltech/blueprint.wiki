@@ -2,6 +2,7 @@
 
 ### Getting Started
 * [[Quick Start|GettingStarted:QuickStart]]
+* [[Core Concepts|GettingStated:CoreConcepts]]
 * [[Request Workflow|GettingStarted:RequestWorkflow]]
 
 ### Application Framework
