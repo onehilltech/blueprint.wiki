@@ -77,6 +77,36 @@ to the console.
 
 ### Application-level listeners
 
+Application-level listeners are listeners defined in application-level components, such
+as a router or controller. Application-level listeners are implemented in a similar manner
+as system-level listeners. The main difference is that application-level listeners require
+manual registration unlike system-level listeners. System-level listeners are registered
+by calling `blueprint.messaging.on(event, listener)`.
+
+As shown in the example below, we are registering a listener for the `app.init` event. It
+has the same implementation as the system-level listener, but we are registering the listener
+in the controller's constructor.
+
+```javascript
+// app/controllers/MapsController.js
+
+const blueprint  = require ('@onehilltech/blueprint')
+    ;
+
+function MapsController () {
+  blueprint.messaging.on ('app.init', this.didAppInit.bind (this));
+}
+
+blueprint.controller (MapsController);
+
+MapsController.prototype.didAppInit = function (app) {
+  // load map api key from google.config.js.
+  this._mapClient = require ('@google/maps').createClient ({key: app.configs.google.maps.apiKey});
+};
+
+module.exports = MapsController;
+```
+
 ## Pre-defined Events
 
 [Blueprint.js](https://github.com/onehilltech/blueprint) has several built-in events emitted
