@@ -19,6 +19,7 @@
 * [[Messaging Framework|Application:Messaging]]
 * [[Modules|Application:Modules]]
   * [[Module Directory|Modules:Listing]]
+* [[Policies|Application:Policies]]
 * [[Testing|Application:Testing]]
 
 ### Tutorials
