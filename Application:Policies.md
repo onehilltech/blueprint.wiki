@@ -108,6 +108,31 @@ module.exports = {
 };
 ```
 
+### Specifying an policy as optional
+
+If a policy is not found, then the framework will display an error. There are scenarios, however,
+when you may want a policy to be optional. For example, a blueprint module may allow a user to 
+configure an optional password strength policy that evaluates the strength of a new password 
+before accepting it as a replacement for the old password.
+
+To declare a policy as optional, just prepend a question mark to the name of the policy
+in the router definition.
+
+```javascript
+const blueprint = require ('@onehilltech/blueprint')
+  , Policy      = blueprint.Policy
+  ;
+
+module.exports = {
+  '/messages': {
+    get: { action: 'MessageController@getMessages', policy: Policy.check ('?ip', '50.18.212.157')}
+  }
+};
+```
+
+Now, the `ip` policy is optional. Meaning, if the policy is found in `app/policies`, then it will
+be applied to the route. If the policy is not found, then it will not generate an error message.
+
 ## Composing Policies from Other Policies
 
 There are scenarios where you many need to define a policy from a set of policies. For 
