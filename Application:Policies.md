@@ -107,3 +107,7 @@ module.exports = {
   }
 };
 ```
+
+## Composing Policies from Other Policies
+
+## Policies for Resources
