@@ -23,11 +23,11 @@ the application has the opportunity to validate the data on the request.
 2. **Sanitization.** Secondly, the request is sanitized. At this point in the workflow, 
 the application has the opportunity to convert the string data to more type-specific data.
 
-3. **Authorized.** Third, the request is authorized. At this point in the workflow, 
+3. **Authorization.** Third, the request is authorized. At this point in the workflow, 
 the application has the opportunity to reject the request is the request lack the 
-proper credentials, or state.
+proper credentials, or state. This is handled by [[policies|Application:Policies]].
 
-4. **Executed.** Lastly, the request is executed. At the point in the workflow, 
+4. **Execution.** Lastly, the request is executed. At the point in the workflow, 
 the application can assume the request has valid data and allowed. This means the
 application can focus on what needs to happen to fulfill the request, and not 
 couple with code outside this concern, i.e., separation of concerns.
