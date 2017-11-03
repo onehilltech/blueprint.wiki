@@ -70,8 +70,10 @@ module.exports = (app) => {
 ```
 
 Inside the function, just implement what should happen when the listener receives
-an event. In our example above, we are going to print that the application is
-initialized.
+an event. In our example above, we are going to print that the application is initialized.
+
+Now, whenever the `app.init` event is emitted, the message above will be printed
+to the console.
 
 ### Application-level listeners
 
