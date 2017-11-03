@@ -152,9 +152,12 @@ app/policies/message/getAll.js
 ```
 
 Each file will export a policy function that is executed each time a request for
-the corresponding action enter the application.
+the corresponding action enter the application. The advantage of this approach is 
+that an application can rewrite policies for resources defined in 
+[[Blueprint modules|Application:Modules]].
 
-The advantage of this approach is that an application can rewrite policies
-for resources defined in [[Blueprint modules|Application:Modules]].
+> If the resource has a namespace, then the resource directory will be a child
+> of the namespace directory (e.g., namespace=custom; app/policies/custom/messages)
+>
 
 ### Manually loading resource policies
