@@ -21,8 +21,6 @@ Below is an example test using [mocha](https://mochajs.org/),
 var blueprint = require ('@onehilltech/blueprint')
   , expect    = require ('chai').expect
   ;
-
-var appPath = /* location of Blueprint.js app */ ;
  
 describe ('MessageRouter', function () {
   describe ('/messages', function () {
